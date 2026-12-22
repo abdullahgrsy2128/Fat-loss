@@ -1,0 +1,11 @@
+# Kantar
+
+Doğal vücut geliştirme için Türkçe karar koçu. Telefonun ana ekranına eklenir, internetsiz açılır.
+Kayıtlar yalnız kullanan kişinin telefonunda durur; bu depoda hiçbir kişisel kayıt yoktur.
+
+## Lisans ve kaynaklar
+
+- `vucut.png` bir resim değil, 3B kas modelinin verisidir. [Z-Anatomy](https://www.z-anatomy.com) (CC BY-SA 4.0) ve
+  "BodyParts3D, © The Database Center for Life Science" ([CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en))
+  modellerinden seçildi, sadeleştirildi ve renklendirildi. Bu haliyle [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılabilir.
+- `fonts/` klasöründeki Sofia Sans yazı tipleri SIL Open Font License 1.1 ile dağıtılır (`fonts/OFL.txt`).

@@ -3,6 +3,10 @@
 Doğal vücut geliştirme için Türkçe karar koçu. Telefonun ana ekranına eklenir, internetsiz açılır.
 Kayıtlar yalnız kullanan kişinin telefonunda durur; bu depoda hiçbir kişisel kayıt yoktur.
 
+- **Sabah ekranı:** kiloyu kaydır, dünü tek dokunuşla yaz.
+- **Karar:** haftalık kilo eğilimi, kalori ve güçten tek bir karar çıkar; kalori yazılmadığında tartıyla karar verir.
+- **Gelişim haritası:** 5 haftadan sonra hangi kasın güçlendiğini 3B modelde gösterir. Güç, kas büyümesinin dolaylı işaretidir.
+
 ## Lisans ve kaynaklar
 
 - `vucut.png` bir resim değil, 3B kas modelinin verisidir. [Z-Anatomy](https://www.z-anatomy.com) (CC BY-SA 4.0) ve

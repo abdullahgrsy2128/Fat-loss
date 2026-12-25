@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-pwa="22.12.2026-4af9">
+<html lang="tr" data-pwa="25.12.2026-a7ae">
 <head>
 <meta charset="utf-8">
 <title>Kantar</title>
@@ -52,6 +52,10 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit;-web
 .eat{background:var(--blk);color:#fff;padding:18px var(--g)}.eat .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:4px 18px}.eat .n{font-size:52px;color:var(--fld)}.eat small{font-size:16px}.eat .n+span{font-size:16px;margin-left:4px}.eat p{grid-column:1/-1;font-size:15px;color:#d9d2bf}
 .q{display:grid;grid-template-columns:repeat(4,1fr);margin-top:14px;border:3px solid var(--line)}.q button{padding:10px 4px 9px;text-align:center;min-height:78px;border-left:1px solid var(--hair)}.q button:first-child{border-left:0}.q .n{display:block;font-size:34px}.q small{display:block;font-size:14px;color:var(--mut);margin-top:3px}.q .no .n{color:var(--red)}
 .dz{display:grid;grid-template-columns:58px repeat(14,1fr);gap:4px 3px;align-items:center;font-size:14px;margin-top:14px}.dz button{grid-row:1/5;display:grid;grid-template-rows:subgrid;gap:4px}.dz i{display:block;aspect-ratio:1;max-height:24px;width:100%;border:2px solid var(--hair)}.dz i.d{background:var(--tx);border-color:var(--tx)}.dz i.y{background:var(--fld);border-color:var(--tx)}.dz em{font-style:normal;font-size:13px;text-align:center;color:var(--mut)}.dz span{font-size:14px}
+/* Sabah: tek ekranda iki cevap */
+.sab{min-height:calc(100vh - 62px)}.sab #kn svg{max-height:23vh}.sab h1{font-size:clamp(38px,10.6vw,56px)}.sab .kg{margin-top:4px}.sab .kg input{height:64px;font-size:64px}.sab .kg button{height:52px}.sab [hidden]{display:none}
+.yg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.yg button{min-height:60px;border:3px solid currentColor;padding:6px 4px;font:800 23px/1 var(--d);text-align:center}.yg small{display:block;font:600 15px/1.2 var(--b);margin-top:3px}.yg .z{grid-column:1/-1;min-height:66px;font-size:27px;background:var(--tx);border-color:var(--tx);color:var(--bg)}.fld .yg .z{background:var(--ink);border-color:var(--ink);color:#fff}
+.ogs{position:sticky;top:62px;z-index:1;background:var(--bg);padding:2px 0 6px;font-size:16px}.ogs .n{font-size:46px}.ogs .n+.n,.ogs .n:nth-of-type(2){margin-left:12px}.ad{display:grid;grid-template-columns:44px 40px 44px;align-items:center;text-align:center}.ad button{height:44px;font:800 28px/1 var(--d);text-align:center;background:var(--soft)}.ek{padding:12px 0}.ek small{display:block}.ogk{position:sticky;bottom:0;background:var(--bg);padding:12px 0 calc(4px + env(safe-area-inset-bottom,0px));margin-top:10px}
 /* Liste */
 .ls{list-style:none;margin:14px 0 0;padding:0;border-top:3px solid var(--line)}.ls>li{border-bottom:1px solid var(--hair)}.fld .ls>li{border-color:rgb(23 20 13/.28)}.ls .r{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:9px 0}.ls .r>:first-child{flex:1}.ls .n{font-size:25px;white-space:nowrap}.ls small{display:block;color:var(--mut);font-size:15px;line-height:1.3}.fld .ls small{color:#4b4330}
 .sx{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 16px;white-space:normal}.sx span{white-space:nowrap}claude-share{--claude-background:transparent;--claude-color:var(--tx)}
@@ -68,9 +72,9 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit;-web
 .bd{background:var(--ink);color:#f5f0e2;padding:calc(env(safe-area-inset-top,0px) + 14px) var(--g) 12px}.bd h1{margin-top:8px;font-size:clamp(34px,9.6vw,52px)}.bs{margin-top:6px;color:#cfc6b0}.bd .ch button{border-color:#5a5341}.bd .ch [aria-pressed=true]{background:var(--fld);border-color:var(--fld);color:var(--ink)}
 .bdw{position:sticky;top:-56px;z-index:3;height:min(60vh,620px);background:radial-gradient(62% 50% at 50% 42%,#40382a,#17140d 80%) var(--ink);overflow:hidden;color:#fff}.bdw.in{position:relative;top:0;height:52vh;margin:10px calc(-1*var(--g)) 0}
 #bdS{position:absolute;inset:0;animation:bdin .45s ease-out}@keyframes bdin{from{opacity:0}}#bdS canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}#bdM{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:700 22px/1.2 var(--d);padding:20px;pointer-events:none}#bdM:empty{display:none}#bdM button{pointer-events:auto;justify-content:center}
-.bdl,.bdb,#bdT{z-index:1}#bdT{position:absolute;inset:6px 0 auto;text-align:center;font-size:15px;color:#a99f88;pointer-events:none}.bd .ch{flex-wrap:wrap}.bd .ch button{flex:1 0 auto;padding:4px 8px}.bdl,.bdl svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}.bdl span{position:absolute;left:0;top:0;font:700 20px/22px var(--d);white-space:nowrap;text-shadow:0 0 4px #17140d,0 0 4px #17140d;opacity:0;transition:opacity .15s}.bdl .k1{color:#ffc66b}.bdl .k2{color:#e9dfc8}
+.bdl,.bdb,#bdT{z-index:1}#bdT{position:absolute;inset:6px 0 auto;text-align:center;font-size:15px;color:#a99f88;pointer-events:none}.bd .ch{flex-wrap:wrap}.bd .ch button{flex:1 0 auto;padding:4px 8px}.bdl,.bdl svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}.bdl span{position:absolute;left:0;top:0;font:700 20px/22px var(--d);white-space:nowrap;text-shadow:0 0 4px #17140d,0 0 4px #17140d;opacity:0;transition:opacity .15s}.bdl .k1{color:#ffc66b}.bdl .k2,.bdl .k6{color:#e9dfc8}.bdl .k3{color:#8be3a4}.bdl .k4{color:#ffd65c}.bdl .k5{color:#b3beff}
 .bdb{position:absolute;right:12px;bottom:12px;display:flex;background:rgb(23 20 13/.7);box-shadow:0 0 0 2px #5a5341}.bdb button{min-width:58px;min-height:44px;font:700 20px/1 var(--d);text-align:center}.bdb button+button{border-left:2px solid #5a5341}
-.da,.dy{display:inline-block;width:11px;height:11px;border-radius:50%;background:#e0261a;margin-right:7px}.dy{background:#f39a1c}.bl #bdI p{margin-top:8px}.bl .ls small{margin-top:3px}.bl .r[aria-pressed=true]{background:var(--soft);box-shadow:-10px 0 0 var(--soft),10px 0 0 var(--soft)}
+.da,.dy{display:inline-block;width:11px;height:11px;border-radius:50%;background:#e0261a;margin-right:7px}.dy{background:#f39a1c}.bl #bdI p{margin-top:8px}.g3,.g4,.g5,.g6{display:inline-block;width:12px;height:12px;border-radius:50%;background:#2fae5a;margin-right:8px}.g4{background:#ffca28;box-shadow:inset 0 0 0 1px #17140d55}.g5{background:#5b6cf0}.g6{background:none;box-shadow:inset 0 0 0 2px var(--mut)}.yr{opacity:.55}#bdR:empty{display:none}.gc{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:18px}.gc b{font:800 26px/1 var(--d)}.go{margin-top:12px;padding:14px;background:var(--soft);display:grid;gap:12px;justify-items:start}.go p{margin:0!important}.bl .ls small{margin-top:3px}.bl .r[aria-pressed=true]{background:var(--soft);box-shadow:-10px 0 0 var(--soft),10px 0 0 var(--soft)}
 /* Kanıt */
 .gx{display:grid;gap:0}.cx{display:block;width:100%;touch-action:pan-y;margin-top:12px;overflow:visible}.cx text{font:500 14px var(--b);fill:currentColor}.cap{font-size:15px;min-height:22px;margin-top:4px}
 .vol{display:grid;grid-template-columns:88px 1fr 40px;gap:9px 10px;align-items:center;margin-top:14px}.vol .t{position:relative;height:20px;background:var(--soft)}.vol .t::before{content:"";position:absolute;inset:0 9.1% 0 36.4%;background:var(--fld)}.vol .t i{position:absolute;inset:5px auto 5px 0;background:var(--tx);box-shadow:0 0 0 2px var(--bg)}.vol .n{font-size:22px;text-align:right}
@@ -351,7 +355,7 @@ const K = (() => {
   function strength(S, t, win = 28, mus) {
     const T = dn(t); let sxx = 0, sxy = 0, n = 0, k = 0; const R = [], G = {};
     for (const id of usedIds(S, t)) {
-      if (mus && (exOf(S, { id }).m[mus] || 0) < 1) continue;
+      if (typeof mus === 'function' ? !mus(id) : mus && (exOf(S, { id }).m[mus] || 0) < 1) continue;
       let h = hist(S, id, t); if (h.length >= 4) h = h.slice(1);      // ilk seans öğrenme payı
       h = h.filter(q => T - dn(q.d) < win && q.top > 0); if (h.length < 2) continue;
       const mx = mean(h.map(q => dn(q.d))), my = mean(h.map(q => Math.log(q.top))); k++;
@@ -361,6 +365,23 @@ const K = (() => {
     const b = sxy / sxx; for (const [x, y, s] of R) { const g = G[s] = G[s] || { xe: 0, x: 0 }; g.xe += x * (y - b * x); g.x += x; }
     const L = Object.values(G), m = L.length, v0 = (.025 ** 2 * sxx + .015 ** 2 * L.reduce((a, g) => a + g.x ** 2, 0)) / sxx ** 2, v1 = L.reduce((a, g) => a + g.xe ** 2, 0) / sxx ** 2 * m / Math.max(1, m - 2);
     return { p: b * 700, se: 1.2 * Math.sqrt((m * v1 + 8 * v0) / (m + 8)) * 700, n, k, m };
+  }
+  /* Kas kas gelişim. G: [{ad, ids:[ana kası bu olan hareketler]}]. Tek kasın kaydı azdır, bu yüzden bütün vücudun ortak eğilimine doğru çekilir;
+     kendi kaydı biriktikçe kendi sesi duyulur. Eşikler gerçek hızı bilinen sanal sporcularda ayarlandı (test/gelisim.js).
+     st: up güçleniyor, up2 büyük ihtimalle güçleniyor, ok belirgin değişim yok, dn geriliyor, az kayıt henüz az */
+  const GEL = { win: 84, tau: .3, bas: 4, m0: .2, s0: .35 };
+  function gelisim(S, t, G) {
+    const T = dn(t), W = GEL.win, s0 = strength(S, t, W), L = sesList(S, t).filter(z => T - dn(z.d) < W && z.ex.some(e => e.s.length)), a = L.length ? dn(L[0].d) : T, wk = (T - a) / 7;
+    let al = null; if (s0) { const v = s0.se ** 2 + .1 ** 2, q = GEL.s0 ** 2; al = { ...s0, p: (s0.p * q + GEL.m0 * v) / (q + v), se: Math.sqrt(q * v / (q + v)) }; }
+    const rows = G.map(g => {
+      const I = new Set(g.ids), z = L.filter(q => q.ex.some(e => I.has(e.id) && e.s.length)), sp = z.length ? (dn(z[z.length - 1].d) - dn(z[0].d)) / 7 : 0, bw = clamp((T - a + 1) / 7, 1, 4);
+      const set = L.filter(q => T - dn(q.d) < 28).reduce((x, q) => x + q.ex.reduce((y, e) => y + (I.has(e.id) ? e.s.filter(s => !(s.q > 4)).length : 0), 0), 0) / bw;
+      const o = { ...g, set, sp, st: 'az', kez: z.length }, s = sp >= GEL.bas - .1 ? strength(S, t, W, id => I.has(id)) : null; if (!s || !al || s.n < 4) return o;
+      const v0 = GEL.tau ** 2 + al.se ** 2, v1 = s.se ** 2, p = (al.p * v1 + s.p * v0) / (v0 + v1), se = Math.sqrt(v0 * v1 / (v0 + v1)), pu = Phi(p / se);
+      const tot = x => (Math.exp(x * Math.min(sp, W / 7) / 100) - 1) * 100;
+      return { ...o, p, se, pu, n: s.n, st: pu > .85 ? 'up' : pu > .7 ? 'up2' : sp >= 8 && Phi((-.1 - p) / se) > .85 ? 'dn' : 'ok', tot: tot(p), lo: tot(p - 1.28 * se), hi: tot(p + 1.28 * se) };
+    });
+    return { rows, al, wk, kez: L.length, ilk: L.length ? ds(a) : null };
   }
   /* Haftalık güç endeksi: hareketler değişse bile zincir kopmaz */
   function sIndex(S, t) {
@@ -502,11 +523,12 @@ const K = (() => {
 
     // Veri yetersiz
     const bf = !P.kSince && c.start < c.on && c.T - c.on <= 5;
-    if (c.age < 14 || (bf ? c.w21 : c.wN) < 6 || !r || r.span < 7) {
+    const wOk = bf ? c.w21 >= 6 : c.wN >= 6 || (c.wN >= 3 && r && r.n >= 8 && r.span >= 14);   // seyrek tartı: pencere uzunsa yeter, belirsizliği zaten ± taşır
+    if (c.age < 14 || !wOk || !r || r.span < 7) {
       const T0 = c.T - c.on, kal = Math.max(14 - c.age, 0), first = !P.kSince;
       if (kal > 0 && !first) return V('bekle', `Karar işliyor. ${kal} gün bekle.`, `Hedef ${ds(c.chg) === t ? 'bugün' : `${c.age} gün önce`} ${nf(P.kcal)} kcal oldu. Su dalgalanması dinmeden yeni karar vermem.`, { kural: 'Her kalori kararından sonra 14 gün ölçülür. Erken müdahale, gürültüye tepki vermektir.', src: ['hall'], wait: kal });
       if (kal > 0) return V('veri', `Hükme ${kal} gün var.`, `Her sabah tart, ne yediğini yaz. ${c.age >= 5 && r ? `Şimdilik haftada ${sg(r.k, 1)} kg görünüyor ama bunun çoğu su olabilir.` : `Yakımını şimdilik ${nf(r50(c.b.avg))} kcal sayıyorum, veri geldikçe düzelteceğim.`}`, { kural: 'İlk 14 günde kalori kararı yok: başta giden kilonun önemli kısmı sudur.', src: ['hall'], wait: kal, back: T0 <= 5 });
-      const m = Math.max(1, 6 - c.wN); return V('tart', c.wN < 6 ? `${m} tartı daha lazım.` : 'Birkaç gün daha tartıl.', c.wN < 6 ? `Son 14 günde ${c.wN || 'hiç'} ${c.wN ? 'kez tartıldın' : 'tartılmadın'}. En az 6 tartı olmadan eğilimi gürültüden ayıramam.` : 'Eğilimi suyun etkisinden ayırmak için birkaç tartı daha gerekiyor.', { kural: 'Son 14 günde en az 6 tartı.', src: [], wait: m });
+      const m = Math.max(1, 6 - c.wN); return V('tart', c.wN < 6 ? `${m} tartı daha lazım.` : 'Birkaç gün daha tartıl.', c.wN < 6 ? `Son 14 günde ${c.wN || 'hiç'} ${c.wN ? 'kez tartıldın' : 'tartılmadın'}. En az 6 tartı olmadan eğilimi gürültüden ayıramam.` : 'Eğilimi suyun etkisinden ayırmak için birkaç tartı daha gerekiyor.', { kural: 'Son 14 günde en az 6 tartı. Daha seyrek tartılıyorsan 4 haftalık pencere kullanılır.', src: [], wait: m });
     }
 
     // Geçmiş günler elle girildiyse: formül yerine gerçek yakımla başla
@@ -518,29 +540,30 @@ const K = (() => {
     const Hz = Math.abs(r.k) < .06 ? 'Kilon neredeyse sabit' : `Haftada ${nf(Math.abs(r.k), 2)} kg ${r.k < 0 ? 'veriyorsun' : 'alıyorsun'}`, off = c.iN >= 8 && c.T - c.kd >= 10 ? c.dev : 0;
     const under = () => V('uyum', 'Hedefin altında yiyorsun. Hedefe çık.', `Günlük hedefinin ortalama ${nf(r50(-off))} kcal altında yiyorsun. ${Hz}. ${ph === 'cut' ? 'Bu hızda kas da gider.' : 'Kas yakıtsız yapılmaz.'} Hedefi değil, tabağı değiştir.`, { ack: 'Tamam, 7 gün hedefte yiyeceğim', kural: 'Ortalama hedeften 150 kcal’den fazla sapıyorsa hedef değil uyum düzeltilir.', src: ph === 'cut' ? ['garthe'] : ['iraki'], conf: pc(ph === 'cut' ? pFast : pSlow) });
     const hz = `haftada ${nf(Math.abs(r.k), 2)} kg`, CK = .8;
+    // Kalori kaydı azsa yakım bilinemez; eksik ya da fazla kalan hız doğrudan kaloriye çevrilir. Adım küçük tutulur.
+    const az = c.iN < 8, fark = Math.abs(g - r.k) * RHO / 7, adim = clamp(r50(.8 * fark), 100, 250), TK = 'Kalori kaydın az, bu kararı yalnız tartından verdim.', TR = 'Kalori kaydı azsa karar kilo eğiliminden çıkar: eksik kalan hız kaloriye çevrilir, tek seferde en çok 250 kcal.';
 
     if (off < -150 && (ph === 'cut' ? pFast : pSlow) > CK) return under();
     if (ph === 'cut' && pFast > CK) {
-      const k = Math.min(r50(c.b.avg - 500), P.kcal + 300), up = Math.max(100, k - P.kcal);
-      return V('hizli', `Fazla hızlı iniyorsun. ${nf(r50(up))} kcal ekle.`, `${hz[0].toUpperCase() + hz.slice(1)} gidiyor${alarm ? ' ve güç de düşüyor' : ''}. Bu hızda giden kilonun içinde kas da var.`, { act: setK(P.kcal + r50(up)), kural: 'Haftada vücut ağırlığının %0,9’undan hızlı kayıp frenlenir.', src: ['garthe', 'helms14'], conf: pc(pFast) });
+      const k = Math.min(r50(c.b.avg - 500), P.kcal + 300), up = az ? adim : Math.max(100, k - P.kcal);
+      return V('hizli', `Fazla hızlı iniyorsun. ${nf(r50(up))} kcal ekle.`, `${hz[0].toUpperCase() + hz.slice(1)} gidiyor${alarm ? ' ve güç de düşüyor' : ''}. Bu hızda giden kilonun içinde kas da var.${az ? ' ' + TK : ''}`, { act: setK(P.kcal + r50(up)), kural: az ? TR : 'Haftada vücut ağırlığının %0,9’undan hızlı kayıp frenlenir.', src: ['garthe', 'helms14'], conf: pc(pFast) });
     }
     if (alarm) { const v = weak(); if (v) return v; }
     if (pSlow > CK) {
       if (ph !== 'bulk' && c.waist && c.str && Phi(-c.waist.k / c.waist.se) > CK && pUp > CK) return V('recomp', 'Tartı duruyor ama bel iniyor. Dokunma.', `Bel 4 haftada ${nf(Math.abs(c.waist.k), 1)} cm indi, güç arttı. Yağ gidiyor, büyük ihtimalle yerine kas geliyor. Tartı bunu göstermez.`, { kural: 'Bel iniyor ve güç artıyorsa tartının durması başarısızlık değildir.', src: ['garthe'], conf: pc(Math.min(Phi(-c.waist.k / c.waist.se), pUp)) });
-      if (c.iN < 8) return V('kayit', 'Önce 7 gün kalori yaz.', `Kilo planda değil ama son 14 günün ${14 - c.iN} gününde kalori yok. Ne yediğini bilmeden kesmek, karanlıkta ateş etmektir.`, { ack: 'Tamam, 7 gün yazacağım', kural: 'Kalori kararı için son 14 günde en az 8 dolu gün gerekir.', src: [], conf: pc(pSlow) });
       if (ph === 'cut') {
         if (off > 150) { const q = pattern(S, t); return V('uyum', 'Hedef doğru. Tabak hedefi aşıyor.', `Günlük hedefini ortalama ${nf(r50(off))} kcal aşıyorsun. ${q ? `Aşım en çok ${q.tx}: ortalama ${sg(r50(q.over), 0)} kcal.` : 'Aşım günlere eşit dağılıyor.'} Hedefi düşürmek bunu çözmez.`, { ack: 'Tamam, 7 gün hedefte kalacağım', tip: q ? { sh: 'Vardiya gününün hedefi zaten yüksek. Yola 40 g proteinli hazır bir öğünle çık, dışarıdan alma.', we: 'Haftanın son üç gününde hedefi 150 aş, ilk dört günde 115 altında kal. Haftalık toplam değişmez.', sl: 'Az uyuduğun gün iştah açılır. O gün ilk öğünü 40 g proteinle aç ve akşamı erken kapat.' }[q.k] : 'Her gün aynı kahvaltıyı ve aynı öğle yemeğini ye. Karar sayısı düşünce aşım da düşer.', kural: 'Ortalama hedeften 150 kcal’den fazla sapıyorsa hedef değil uyum düzeltilir.', src: ['hall'], conf: pc(pSlow) }); }
-        let k = clamp(r50(c.b.avg - 500), P.kcal - 300, P.kcal - 100);
+        let k = az ? P.kcal - adim : clamp(r50(c.b.avg - 500), P.kcal - 300, P.kcal - 100);
         if (k < c.fl) {
           if (P.kcal > c.fl) return V('yavas', `Plandan yavaşsın. ${nf(P.kcal - c.fl)} kcal kes.`, `${hz[0].toUpperCase() + hz.slice(1)} ${r.k > 0 ? 'alıyorsun' : 'veriyorsun'}. ${nf(c.fl)} kcal tabanın: bunun altına inmem.`, { act: setK(c.fl), kural: 'Hedef, dinlenik yakımının altına inmez.', src: ['murphy', 'helms14'], conf: pc(pSlow) });
           return V('taban', 'Kaloriyi daha fazla kesme.', `Zaten ${nf(P.kcal)} kcal tabanındasın, ${Math.abs(r.k) < .06 ? 'kilon neredeyse sabit' : `haftada ${r.k < 0 ? 'ancak ' : ''}${nf(Math.abs(r.k), 2)} kg ${r.k < 0 ? 'veriyorsun' : 'alıyorsun'}`}. Büyük ihtimalle kayıtta görünmeyen yemek var: yağ, sos, içecek, atıştırma. 7 gün her şeyi tartarak yaz.`, { ack: 'Tamam, 7 gün tartarak yazacağım', kural: 'Taban = dinlenik yakım. Altına inmek yerine kayıt düzeltilir.', src: ['hall'], conf: pc(pSlow) });
         }
-        return V('yavas', `Plandan yavaşsın. ${nf(P.kcal - k)} kcal kes.`, `${Math.abs(r.k) < .06 ? 'Kilon yerinde sayıyor' : `${hz[0].toUpperCase() + hz.slice(1)} ${r.k > 0 ? 'alıyorsun' : 'veriyorsun'}`}; plan haftada ${nf(Math.abs(g), 2)} kg vermek. Gerçek yakımın ${nf(r50(c.b.avg))} kcal çıktı${c.b.avg - P.kcal < 450 ? ', açığın sandığından küçük' : ''}.`, { act: setK(k), kural: 'Yeni hedef = bulunan gerçek yakım − 500 kcal. Tek seferde en çok 300 kcal değişir.', src: ['murphy', 'garthe', 'helms14'], conf: pc(pSlow) });
+        return V('yavas', `Plandan yavaşsın. ${nf(P.kcal - k)} kcal kes.`, `${Math.abs(r.k) < .06 ? 'Kilon yerinde sayıyor' : `${hz[0].toUpperCase() + hz.slice(1)} ${r.k > 0 ? 'alıyorsun' : 'veriyorsun'}`}; plan haftada ${nf(Math.abs(g), 2)} kg vermek. ${az ? `${TK} Her zamanki gününden bu kadarını çıkar.` : `Gerçek yakımın ${nf(r50(c.b.avg))} kcal çıktı${c.b.avg - P.kcal < 450 ? ', açığın sandığından küçük' : ''}.`}`, { act: setK(k), kural: az ? TR : 'Yeni hedef = bulunan gerçek yakım − 500 kcal. Tek seferde en çok 300 kcal değişir.', src: ['murphy', 'garthe', 'helms14'], conf: pc(pSlow) });
       }
-      const k = clamp(r50(c.b.avg + (ph === 'bulk' ? 250 : 0)), P.kcal + 100, P.kcal + 250);
-      return V('az', `${ph === 'hold' ? 'Kilo kaybediyorsun' : 'Kilo planın altında'}. ${nf(k - P.kcal)} kcal ekle.`, ph === 'hold' ? `${Hz}, oysa bu dönemin işi kiloyu korumak.` : `${Hz}, plan haftada ${nf(g, 2)} kg almak. Kas dönemi yakıtsız yürümez.`, { act: setK(k), kural: ph === 'hold' ? 'Koruma döneminde haftada en çok %0,2 oynama.' : 'Kas döneminde haftada vücut ağırlığının %0,15-0,5’i.', src: ['iraki', 'helms23'], conf: pc(pSlow) });
+      const k = az ? P.kcal + adim : clamp(r50(c.b.avg + (ph === 'bulk' ? 250 : 0)), P.kcal + 100, P.kcal + 250);
+      return V('az', `${ph === 'hold' ? 'Kilo kaybediyorsun' : 'Kilo planın altında'}. ${nf(k - P.kcal)} kcal ekle.`, ph === 'hold' ? `${Hz}, oysa bu dönemin işi kiloyu korumak.` : `${Hz}, plan haftada ${nf(g, 2)} kg almak. Kas dönemi yakıtsız yürümez.${az ? ' ' + TK : ''}`, { act: setK(k), kural: az ? TR : ph === 'hold' ? 'Koruma döneminde haftada en çok %0,2 oynama.' : 'Kas döneminde haftada vücut ağırlığının %0,15-0,5’i.', src: ['iraki', 'helms23'], conf: pc(pSlow) });
     }
-    if (ph !== 'cut' && pFast > CK) { const k = Math.max(c.fl, clamp(r50(c.b.avg + (ph === 'bulk' ? 250 : 0)), P.kcal - 250, P.kcal - 100)); const low = k >= P.kcal; if (off > 150) return V('uyum', 'Hedef doğru. Tabak hedefi aşıyor.', `Günlük hedefini ortalama ${nf(r50(off))} kcal aşıyorsun. ${Hz}. Fazladan gelen kilonun çoğu yağ.`, { ack: 'Tamam, 7 gün hedefte kalacağım', kural: 'Ortalama hedeften 150 kcal’den fazla sapıyorsa hedef değil uyum düzeltilir.', src: ['helms23'], conf: pc(pFast) }); if (low) return V('taban', 'Kaloriyi daha fazla kesme.', `Zaten ${nf(P.kcal)} kcal tabanındasın ama kilo artıyor. Büyük ihtimalle kayıtta görünmeyen yemek var: yağ, sos, içecek, atıştırma. 7 gün her şeyi tartarak yaz.`, { ack: 'Tamam, 7 gün tartarak yazacağım', kural: 'Taban = dinlenik yakım. Altına inmek yerine kayıt düzeltilir.', src: ['hall'], conf: pc(pFast) }); return V('cok', `Fazla hızlı alıyorsun. ${nf(P.kcal - k)} kcal kes.`, ph === 'hold' ? `${Hz}, oysa bu dönemin işi kiloyu korumak.` : `${Hz}, plan ${nf(g, 2)}. Fazladan gelen kilonun çoğu yağ.`, { act: setK(k), kural: 'Hızlı kilo alımı kası değil yağı hızlandırır.', src: ['helms23', 'iraki'], conf: pc(pFast) }); }
+    if (ph !== 'cut' && pFast > CK) { const k = Math.max(c.fl, az ? P.kcal - adim : clamp(r50(c.b.avg + (ph === 'bulk' ? 250 : 0)), P.kcal - 250, P.kcal - 100)); const low = k >= P.kcal; if (off > 150) return V('uyum', 'Hedef doğru. Tabak hedefi aşıyor.', `Günlük hedefini ortalama ${nf(r50(off))} kcal aşıyorsun. ${Hz}. Fazladan gelen kilonun çoğu yağ.`, { ack: 'Tamam, 7 gün hedefte kalacağım', kural: 'Ortalama hedeften 150 kcal’den fazla sapıyorsa hedef değil uyum düzeltilir.', src: ['helms23'], conf: pc(pFast) }); if (low) return V('taban', 'Kaloriyi daha fazla kesme.', `Zaten ${nf(P.kcal)} kcal tabanındasın ama kilo artıyor. Büyük ihtimalle kayıtta görünmeyen yemek var: yağ, sos, içecek, atıştırma. 7 gün her şeyi tartarak yaz.`, { ack: 'Tamam, 7 gün tartarak yazacağım', kural: 'Taban = dinlenik yakım. Altına inmek yerine kayıt düzeltilir.', src: ['hall'], conf: pc(pFast) }); return V('cok', `Fazla hızlı alıyorsun. ${nf(P.kcal - k)} kcal kes.`, ph === 'hold' ? `${Hz}, oysa bu dönemin işi kiloyu korumak.` : `${Hz}, plan ${nf(g, 2)}. Fazladan gelen kilonun çoğu yağ.`, { act: setK(k), kural: 'Hızlı kilo alımı kası değil yağı hızlandırır.', src: ['helms23', 'iraki'], conf: pc(pFast) }); }
 
     const inB = 1 - pSlow - pFast;
     if (inB < .6) return V('izle', 'Sınırdasın. Bir hafta daha ölç.', `${Hz}, bu hedef bandın kenarı. Henüz %80 emin değilim; emin olmadan kaloriye dokunmam.`, { kural: 'Kalori ancak %80 eminlikle değişir. Gerisi gürültüye tepki olur.', src: ['hall'], conf: pc(Math.max(pSlow, pFast)) });
@@ -601,7 +624,7 @@ const K = (() => {
       if (o.gym !== false && (w === 0 || w === 1 || w === 3 || w === 4) && R() < .94) {
         const day = { ...S.prog.days[di++ % 4], f: 1 + (o.sn ?? .012) * g() }, ex = [];
         for (const r of day.ex) {
-          const e = exOf(S, r), pl = plan(e, S, t), st = [], L = LV[r.id] = LV[r.id] || { e: e1(eff(e, base[r.id] || 20, S), e.lo + 2) }; L.e *= 1 + (bad ? -.012 : (o.gain ?? .0045) * Math.exp(-i / 120)) * (1 + .3 * g());
+          const e = exOf(S, r), pl = plan(e, S, t), st = [], L = LV[r.id] = LV[r.id] || { e: e1(eff(e, base[r.id] || 20, S), e.lo + 2) }; L.e *= 1 + (bad ? -.012 : (o.gain ?? .0045) * ((o.gk || {})[r.id] ?? 1) * Math.exp(-i / 120)) * (1 + .3 * g());
           const td = L.e * (1 + (o.en ?? .014) * g()) * day.f; const w1 = pl.w ?? base[r.id];
           for (let k = 0; k < r.sets; k++) { const nx = k ? nextSet(e, st, S, t, pl) : { w: w1 }; const cp = Math.max(1, Math.floor(30 * (td * (1 - .045 * k) / eff(e, nx.w, S) - 1) + .35)); const fail = k === 0 ? e.safe : nx.fail; st.push({ w: nx.w, r: Math.max(1, fail ? cp : cp - 1), q: fail ? 0 : 1 }); }
           const z = { id: r.id, s: st }; if (e.safe && r.id === 'scurl' && i % 14 < 5) { const en = st[st.length - 1].r; z.tst = { felt: Math.max(1, en - 2 - Math.round(1.4 + .6 * g())), end: en }; } ex.push(z);
@@ -613,7 +636,7 @@ const K = (() => {
     return { S, true: { Eb: Eb - (o.adapt ?? 22) * (w0 - W) + adp, cT, W, und }, log };
   }
 
-  return { at, TRY, DAY, RHO, dn, ds, now, dow, mean, med, clamp, r50, Phi, MUS, LIB, lib, PROG, PROG3, exOf, navy, bmr, ffmi, last, kph, prior, floorK, ols, rate, trend, burn, avgH, dayTarget, okK, biasOf, cap, eff, e1, sesList, hist, usedIds, strength, sIndex, volume, planVol, bOf, plan, drop, nextSet, plates, nf, sg, pct, BAND, goalRate, ctx, pattern, verdict, eta, apply, regoal, outcome, sim };
+  return { at, TRY, DAY, RHO, dn, ds, now, dow, mean, med, clamp, r50, Phi, MUS, LIB, lib, PROG, PROG3, exOf, navy, bmr, ffmi, last, kph, prior, floorK, ols, rate, trend, burn, avgH, dayTarget, okK, biasOf, cap, eff, e1, sesList, hist, usedIds, strength, sIndex, gelisim, GEL, volume, planVol, bOf, plan, drop, nextSet, plates, nf, sg, pct, BAND, goalRate, ctx, pattern, verdict, eta, apply, regoal, outcome, sim };
 })();
 </script>
 <script>
@@ -773,10 +796,83 @@ precision highp float;in vec2 u;out vec4 o;void main(){float d=length(u);float a
 })();
 </script>
 <script>
+/* Sık yenenler: ad, porsiyon, kcal, protein g. Ortalama değerler; paketin üstünde yazan varsa o esastır. */
+const BES = `Yumurta|1 büyük|72|6
+Yumurta beyazı|100 g|52|11
+Tavuk göğüs|150 g pişmiş|250|46
+Tavuk but, derisiz|150 g pişmiş|270|37
+Kıyma, az yağlı|150 g pişmiş|320|39
+Dana biftek|150 g pişmiş|290|43
+Kuzu eti|150 g pişmiş|385|38
+Köfte|120 g|290|24
+Ton balığı, suda|küçük kutu 95 g|85|18
+Somon|150 g pişmiş|310|33
+Karides|100 g pişmiş|99|24
+Sucuk|50 g|225|10
+Whey protein|1 ölçek 30 g|120|24
+Süt, tam yağlı|250 ml|155|8
+Süt, az yağlı|250 ml|115|9
+Yoğurt|200 g|122|7
+Süzme yoğurt, yağsız|170 g|100|17
+Beyaz peynir|30 g|80|4
+Kaşar peyniri|30 g|120|7
+Lor peyniri|100 g|98|11
+Ayran|200 ml|75|4
+Ekmek|1 dilim 35 g|90|4
+Lavaş|1 orta 60 g|180|5
+Pide ekmeği|100 g|270|9
+Simit|1 adet|300|10
+Pirinç, haşlanmış|200 g pişmiş|260|5
+Pilav, yağlı|200 g|360|6
+Bulgur pilavı|200 g|240|6
+Makarna|200 g pişmiş|316|12
+Yulaf|50 g kuru|190|7
+Patates, haşlanmış|200 g|174|4
+Patates kızartması|orta boy|350|4
+Mercimek çorbası|1 kase|170|9
+Kuru fasulye|1 tabak 250 g|300|16
+Nohut yemeği|1 tabak 250 g|310|14
+Salata, yağsız|1 kase|35|2
+Brokoli|150 g|52|4
+Muz|1 orta|105|1
+Elma|1 orta|95|0
+Portakal|1 orta|62|1
+Orman meyvesi|100 g|50|1
+Üzüm|150 g|104|1
+Hurma|2 büyük|133|1
+Avokado|yarım|120|1
+Zeytinyağı|1 yemek kaşığı|119|0
+Tereyağı|1 yemek kaşığı|102|0
+Fıstık ezmesi|1 yemek kaşığı|94|4
+Kuruyemiş|1 avuç 30 g|180|5
+Zeytin|10 adet|50|0
+Bal|1 yemek kaşığı|64|0
+Döner dürüm|1 adet|650|35
+Lahmacun|1 adet|270|12
+Kıymalı pide|yarım|500|22
+Hamburger|1 adet|540|26
+Tavuk burger|1 adet|480|25
+Pizza|2 dilim|570|24
+Tavuk nugget|6 adet|270|14
+Suşi rulo|1 el rulosu|200|7
+Snack pack|orta boy|1200|55
+Çikolata|50 g|265|4
+Bisküvi|3 adet|190|3
+Dondurma|1 top|137|2
+Baklava|1 dilim|200|3
+Cips|küçük paket 45 g|240|3
+Kola|375 ml|160|0
+Portakal suyu|250 ml|112|2
+Sütlü kahve|orta boy|130|7
+Şekerli çay|2 şeker|32|0
+Enerji içeceği|250 ml|112|1
+Bira|375 ml|150|1`.split('\n').map(s => { const [n, o, k, p] = s.split('|'); return { n, o, k: +k, p: +p }; });
+</script>
+<script>
 /* KANTAR ekranı. Kararlar motorda (K), burada yalnızca gösterme, yazma ve eşitleme var.
    Kişisel veri: data/users/<id>/ altında. profile, prog, dec, d-YYYY-AA (günler), s-YYYY-AA (antrenmanlar). */
 {
-  const { nf, sg, pct, ds, dn, now, exOf, MUS, lib, LIB } = K;
+  const { nf, sg, pct, ds, dn, now, exOf, MUS, lib, LIB, Phi } = K;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const num = s => { s = String(s).replace(/\s/g, ''); if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, ''); const v = parseFloat(s.replace(',', '.')); return isFinite(v) ? v : null; };
@@ -935,8 +1031,32 @@ precision highp float;in vec2 u;out vec4 o;void main(){float d=length(u);float a
     const D = Z.prog.days, L = K.sesList(Z, t).filter(z => !z.open && z.ex.length), z = L[L.length - 1], k = z ? D.findIndex(d => d.id === z.day) : -1, i = (k + 1) % D.length, T = dn(t), did = d => L.some(q => q.d === ds(d)); return { i, day: D[i], done: did(T) ? z : null, rest: !did(T) && did(T - 1) && did(T - 2) }; }
   const openSes = () => Object.entries(ST().ses).find(([, z]) => z.open && !z.del && z.ex.length);
 
+  /* Beş saniyelik sabah: kiloyu kaydır, dününe tek dokunuşla cevap ver. Yemek düğmesi kiloyu da kaydeder. */
+  let sabW = null;
+  // Yedekten ya da buluttan bozuk satır gelirse atılır, uygulama yine açılır
+  const say = (x, a, b) => typeof x === 'number' && x >= a && x <= b, ogL = L => (Array.isArray(L) ? L : []).filter(q => q && typeof q.n === 'string' && q.n && say(q.k, 0, 5000) && say(q.p, 0, 500)).slice(0, 60).map(q => ({ n: q.n, o: typeof q.o === 'string' ? q.o : '', k: q.k, p: q.p, a: say(q.a, 0, 20) ? q.a : 1 }));
+  const ogT = L => ogL(L).reduce((a, q) => ({ k: a.k + q.k * q.a, p: a.p + q.p * q.a }), { k: 0, p: 0 }), r10 = x => Math.round(x / 10) * 10;
+  // Normal bir gün: kendi yazdığın liste; yoksa son 14 günün ortancası; o da yoksa o günün hedefi
+  function normal(Z, d) {
+    const o = ogT(Z.profile.og); if (o.k >= 900) return { k: r10(o.k), p: Math.round(o.p), s: 'og' }; const T = dn(d), a = []; for (let i = 1; i <= 14; i++) { const q = Z.days[ds(T - i)]; if (q && q.kcal >= 900) a.push(q); }
+    if (a.length >= 4) { const p = a.filter(q => q.p).map(q => q.p); return { k: r10(K.med(a.map(q => q.kcal))), p: p.length >= 3 ? Math.round(K.med(p)) : null, s: 'med' }; } return { k: r10(K.dayTarget(Z, d).kcal), p: null, s: 'hedef' };
+  }
+  const sabah = (Z, t) => { if (demo || LS.get(KEY + '.sab') === t || new Date().getHours() < 4) return null; const y = ds(dn(t) - 1), o = { w: (Z.days[t] || {}).w == null, k: y >= Z.profile.start && (Z.days[y] || {}).kcal == null }; return o.w || o.k ? { ...o, y } : null; };
+  const yeB = (b, d) => `<div class="yg"><button class="z" data-a="ye:0:${d}">${b.s === 'hedef' ? 'Hedefim kadar' : 'Her zamanki gibi'}<small>${nf(b.k)} kcal</small></button>${[[-300, 'Az'], [300, 'Fazla'], [700, 'Çok fazla']].map(([x, l]) => `<button data-a="ye:${x}:${d}">${l}<small>${sg(x, 0)}</small></button>`).join('')}</div>`;
+  function vSabah(Z, t, s) {
+    const c = K.ctx(Z, t), b = s.k && normal(Z, s.y), P = Z.profile; live = { tilt: 0, c };
+    return `<section class="fld sab"><div class="wrap">${head()}<div id="kn">${kantar({ w: sabW ?? c.W, gw: P.phase === 'hold' ? null : P.gw, tl: c.tl })}</div><h1>${s.w ? 'Bu sabah kaç kilosun?' : 'Dün nasıl yedin?'}</h1>
+${s.w ? ruler(sabW ?? (c.raw ? c.raw.v : c.W), sabW != null) + `<p class="sm" id="sbi" style="text-align:center;margin-top:8px">${sabW != null ? '' : c.raw ? `Son tartın ${nf(c.raw.v, 1)}. Cetveli kaydır.` : 'Cetveli kaydır.'}</p>` : ''}
+${s.k ? `${s.w ? '<h2 style="margin-top:14px">Dün nasıl yedin?</h2>' : `<p class="lead">${fd(s.y, 1)}. Kabaca bilmen yeter, önemli olan her gün yazman.</p>`}${yeB(b, s.y)}<div class="row" style="margin-top:6px"><button class="lk" data-a="ogG:${s.y}">Farkını seç</button><button class="lk" data-a="ck:kcal">Sayıyı yaz</button>${b.s === 'og' ? '' : '<button class="lk" data-a="ogO">Her zamanki günümü kur</button>'}</div>` : ''}
+<div class="row" style="margin-top:${s.k ? 4 : 14}px">${s.w ? `<button class="b" id="sbk" data-a="sabK"${sabW == null ? s.k ? ' hidden' : ' disabled' : ''}>${s.k ? 'Yalnız kiloyu kaydet' : 'Kaydet'}</button>` : ''}<button class="lk" data-a="sabX">${s.w && !s.k ? 'Bugün tartılmadım' : 'Şimdi değil'}</button></div></div></section>`;
+  }
+  // Gün bitince bugünü, bir de son haftada boş kalan günleri tek dokunuşla yazdır
+  function yeE(Z, t, q) {
+    const T = dn(t), b = [], ak = new Date().getHours() >= 19 && q.kcal == null; for (let i = 2; i <= 7; i++) { const d = ds(T - i); if (d >= Z.profile.start && (Z.days[d] || {}).kcal == null) b.push(d); }
+    return (ak ? `<h3 style="margin-top:22px">Gün bitti mi?</h3><p class="mut sm">Bugünü şimdi yazarsan sabaha kalmaz.</p>${yeB(normal(Z, t), t)}<button class="lk" data-a="ogG:${t}">Farkını seç</button>` : '') + (b.length ? `<h3 style="margin-top:22px">Son haftada ${b.length} günün boş</h3><p class="mut sm">${b.reverse().map(fk).join(', ')}. Hepsi sıradan günlerse tek dokunuş yeter.</p><div class="row" style="margin-top:8px"><button class="b o" data-a="yeH">Hepsi her zamanki gibiydi</button></div>` : '');
+  }
   function vHome() {
-    const { S: Z, t } = cur(), P = Z.profile, v = K.verdict(Z, t), c = v.c, T = K.dayTarget(Z, t), q = Z.days[t] || {}, yk = ds(dn(t) - 1), y = Z.days[yk] || {}, nx = nextDay(Z, t), os = !demo && openSes();
+    const { S: Z, t } = cur(), sb = sabah(Z, t); if (sb) return vSabah(Z, t, sb); const P = Z.profile, v = K.verdict(Z, t), c = v.c, T = K.dayTarget(Z, t), q = Z.days[t] || {}, yk = ds(dn(t) - 1), y = Z.days[yk] || {}, nx = nextDay(Z, t), os = !demo && openSes();
     const act = v.back && !demo ? '<button class="b" data-a="back">Geçmiş günleri gir, hüküm bugün gelsin</button>' : v.act ? `<button class="b" data-a="apply">${v.act.label}</button>` : v.ack ? `<button class="b" data-a="apply">${v.ack}</button>` : '';
     const cell = (k, l, val) => `<button data-a="ck:${k}" class="${val == null ? 'no' : ''}"><span class="n">${val == null ? '+' : val}</span><small>${l}</small></button>`;
     const T0 = dn(t), dz = Array.from({ length: 14 }, (_, i) => ds(T0 - 13 + i)), sd = new Set(K.sesList(Z, t).map(z => z.d)); live = v;
@@ -944,12 +1064,14 @@ precision highp float;in vec2 u;out vec4 o;void main(){float d=length(u);float a
     return `<section class="fld hero"><div class="wrap">${head()}<div id="kn">${kantar({ w: c.W, gw: P.phase === 'hold' ? null : P.gw, tl: c.tl })}</div>
 <h1>${v.ti}</h1><p class="lead">${v.b}</p>${v.tip ? `<p class="tip">${v.tip}</p>` : ''}
 <div class="row">${act}<button class="lk" data-a="why">Neden?</button></div>${v.conf ? `<p class="cf">Eminlik %${v.conf}. ${c.wN} tartı, ${c.iN} kalori günü, ${c.sN} antrenman.</p>` : ''}</div></section>
-<div class="rest"><section class="eat"><div class="wrap"><div><small>Bugün ye</small><br><span class="n">${nf(T.kcal)}</span><span>kcal</span></div><div><small>Protein</small><br><span class="n">${T.p}</span><span>g</span></div><p>${T.h == null ? 'Bugünkü vardiya saatini yaz, hedefi ona göre ayarlayayım.' : T.adj > 0 ? `${nf(T.h, T.h % 1 ? 1 : 0)} saat vardiya için ${nf(T.adj)} kcal eklendi.` : T.adj < 0 ? `Vardiya az, ${nf(-T.adj)} kcal düşüldü. Haftalık toplam aynı.` : 'Ortalama bir vardiya günü.'}</p></div></section>
+<div class="rest"><section class="eat"><div class="wrap"><div><small>Bugün ye</small><br><span class="n">${nf(T.kcal)}</span><span>kcal</span></div><div><small>Protein</small><br><span class="n">${T.p}</span><span>g</span></div><p>${T.h == null ? 'Bugünkü vardiya saatini yaz, hedefi ona göre ayarlayayım.' : T.adj > 0 ? `${nf(T.h, T.h % 1 ? 1 : 0)} saat vardiya için ${nf(T.adj)} kcal eklendi.` : T.adj < 0 ? `Vardiya az, ${nf(-T.adj)} kcal düşüldü. Haftalık toplam aynı.` : 'Ortalama bir vardiya günü.'}</p>${ogU(Z)}</div></section>
 <section class="sec" style="border-top:0"><div class="wrap"><h2>Bugünü tart</h2><div class="q">${cell('w', 'Bu sabah kg', q.w != null ? nf(q.w, 1) : null)}${cell('kcal', 'Dün kcal', y.kcal != null ? nf(y.kcal) : null)}${cell('sl', 'Uyku saat', q.sl != null ? nf(q.sl, q.sl % 1 ? 1 : 0) : null)}${cell('sh', 'Vardiya saat', q.sh != null ? nf(q.sh, q.sh % 1 ? 1 : 0) : null)}</div>
 ${mz && !demo ? `<button class="lk" data-a="ck:wa">Bel ölçün ${wa ? wa.ago + ' günlük, yenile' : 'yok, ekle'}</button>` : ''}
-<div class="dz" role="group" aria-label="Son 14 gün"><em></em>${dz.map((d, i) => `<em>${i % 2 ? +d.slice(8) : ''}</em>`).join('')}<span>Kilo</span>${dz.map((d, i) => { const e = Z.days[d] || {}; return `<button data-a="day:${d}" aria-label="${fd(d)}: kilo ${e.w ?? 'yok'}, kalori ${e.kcal ?? 'yok'}" style="grid-column:${i + 2};grid-row:2/5"><i class="${e.w ? 'd' : ''}"></i><i class="${e.kcal ? 'd' : ''}"></i><i class="${sd.has(d) ? 'y' : ''}"></i></button>`; }).join('')}<span style="grid-row:3;grid-column:1">Kalori</span><span style="grid-row:4;grid-column:1">Salon</span></div>${demo ? '' : '<button class="lk" data-a="back">Eksik günleri topluca gir</button>'}</div></section>
+<div class="dz" role="group" aria-label="Son 14 gün"><em></em>${dz.map((d, i) => `<em>${i % 2 ? +d.slice(8) : ''}</em>`).join('')}<span>Kilo</span>${dz.map((d, i) => { const e = Z.days[d] || {}; return `<button data-a="day:${d}" aria-label="${fd(d)}: kilo ${e.w ?? 'yok'}, kalori ${e.kcal ?? 'yok'}" style="grid-column:${i + 2};grid-row:2/5"><i class="${e.w ? 'd' : ''}"></i><i class="${e.kcal ? 'd' : ''}"></i><i class="${sd.has(d) ? 'y' : ''}"></i></button>`; }).join('')}<span style="grid-row:3;grid-column:1">Kalori</span><span style="grid-row:4;grid-column:1">Salon</span></div>${demo ? '' : yeE(Z, t, q) + '<div><button class="lk" data-a="back">Eksik günleri topluca gir</button></div>'}</div></section>
 <section class="sec"><div class="wrap"><div class="row sp" style="margin-top:0"><div style="flex:1 1 180px"><h2>${os ? esc(os[1].n) + ' sürüyor' : nx.done ? esc(nx.done.n || dayN(Z, nx.done.day)) + ' tamam' : nx.rest ? 'Bugün dinlen' : esc(nx.day.n)}</h2><p class="mut">${os ? 'Kaldığın setten devam et.' : nx.done ? `Sıradaki: ${esc(nx.day.n)}.` : nx.rest ? (nx.plan ? `Sıradaki: ${esc(nx.day.n)}${nx.o === 1 ? ', yarın' : ''}.${nx.kac != null ? ` ${esc(Z.prog.days[nx.kac].n)} yapılmadı, istersen bugün yap.` : ''}` : `İki gün üst üste çalıştın. Sıradaki: ${esc(nx.day.n)}.`) : `${nx.day.ex.length} hareket, ${nx.day.ex.reduce((a, r) => a + r.sets, 0)} set, yaklaşık ${mins(Z, nx.day)} dakika.`}</p></div><button class="b k" data-a="${os ? 'resume' : nx.done ? 'tab:vucut' : 'tab:gym'}">${os ? 'Devam et' : nx.done ? 'Çalışan kaslar' : 'Aç'}</button></div></div></section>${yedU()}</div>`;
   }
+  // Her zamanki gün hedefin dışında kaldıysa söyle: karar tabakta karşılığını bulsun
+  function ogU(Z) { const o = ogT(Z.profile.og), f = r10(o.k - Z.profile.kcal); if (demo || o.k < 900 || Math.abs(f) <= 120) return ''; return `<p style="margin-top:6px">Her zamanki günün ${nf(r10(o.k))} kcal, hedefinin ${nf(Math.abs(f))} ${f > 0 ? 'üstünde' : 'altında'}. <button class="lk" style="min-height:0;color:var(--fld)" data-a="ogO">${f > 0 ? 'Neyi çıkarayım?' : 'Ne ekleyeyim?'}</button></p>`; }
   // Telefon sürümünde kayıt yalnız telefondadır: 4 kayıttan sonra, 7 günde bir yedek hatırlatılır
   function yedU() { if (!PWA || demo) return ''; const n = yedN(); if ((n != null && n < 7) || Object.values(S.days).filter(d => d.w || d.kcal).length + Object.values(S.ses).filter(z => !z.del && !z.open).length < 4) return ''; return `<section class="sec"><div class="wrap"><div class="row sp" style="margin-top:0"><div style="flex:1 1 180px"><h2>Yedek zamanı</h2><p class="mut">${n == null ? 'Kayıtların şu an yalnız bu telefonda.' : `Son yedek ${n} gün önce.`} Dosyayı iCloud Drive’a kaydet.</p></div><button class="b k" data-a="bak">Yedekle</button></div></div></section>`; }
   const dayN = (Z, id) => (Z.prog.days.find(d => d.id === id) || {}).n || 'Antrenman';
@@ -959,6 +1081,7 @@ ${mz && !demo ? `<button class="lk" data-a="ck:wa">Bel ölçün ${wa ? wa.ago + 
   function ckOpen(k, d) {
     const { S: Z, t } = cur(), T = t, D = d || T, isT = D === T, kd = isT ? ds(dn(T) - 1) : D, q = Z.days[D] || {}, y = Z.days[kd] || {}, lw = K.last(Z, D, 'w'), wa = K.last(Z, D, 'wa'), nk = K.last(Z, D, 'nk');
     ck = { d: D, kd, w: q.w ?? null, w0: q.w ?? (lw ? lw.v : Z.profile.w0), sl: q.sl ?? null, sh: q.sh ?? null, kcal: y.kcal ?? null, p: y.p ?? null, wa: q.wa ?? null, nk: q.nk ?? null };
+    if (isT && sabW != null) ck.w = ck.w0 = sabW;
     const needW = k === 'wa' || !wa || wa.ago > 6 || q.wa != null;
     open(isT ? 'Bugünü tart' : fd(D, 1), `${ruler(ck.w0, ck.w != null)}<p class="mut sm" id="wl" style="text-align:center">${ck.w != null ? 'Sabah, tuvaletten sonra, aç karnına.' : 'Cetveli kaydır ya da sayıya dokunup yaz.'}</p>
 <div class="lb">Gece kaç saat uyudun?</div>${chips('sl', [[4.5, '5’ten az'], [5.5, '5-6'], [6.5, '6-7'], [7.5, '7-8'], [8.5, '8+']], ck.sl)}
@@ -967,9 +1090,33 @@ ${mz && !demo ? `<button class="lk" data-a="ck:wa">Bel ölçün ${wa ? wa.ago + 
 ${(ask || PWA) && !demo ? '<button class="lk" data-a="est">Saymadım, yazıyla anlatayım</button><div id="est"></div>' : ''}
 ${needW ? `<div class="two"><label>Bel (cm) <small>haftada 1</small><input class="i" id="ck-wa" data-i="ck:wa" inputmode="decimal" autocomplete="off" value="${ck.wa != null ? kg(ck.wa) : ''}" placeholder="${wa ? kg(wa.v) : ''}"></label><label>Boyun (cm) <small>ayda 1</small><input class="i" id="ck-nk" data-i="ck:nk" inputmode="decimal" autocomplete="off" value="${ck.nk != null ? kg(ck.nk) : ''}" placeholder="${nk ? kg(nk.v) : ''}"></label></div>` : ''}
 <div class="row"><button class="b w" data-a="ckSave">Kaydet</button></div>`);
-    rulerInit(ck.w0, v => { ck.w = v; $('#wl').textContent = 'Sabah, tuvaletten sonra, aç karnına.'; });
+    rulerInit(ck.w0, v => { ck.w = v; $('#wl').textContent = 'Sabah, tuvaletten sonra, aç karnına.'; }, $('#sh'));
     const f = { kcal: '#ck-kcal', wa: '#ck-wa' }[k]; if (f && $(f)) setTimeout(() => $(f).scrollIntoView({ block: 'center' }), 60);
   }
+  /* Her zamanki günüm (d yok) ya da o günün farkı (d var). Aynı pencere: liste, adet, arama. */
+  let og = null; const kuc = x => String(x).toLocaleLowerCase('tr');
+  function ogO(d) {
+    const P = ST().profile; og = { d: d || null, L: ogL(P.og), q: '', ek: false };
+    open(d ? `${d === now() ? 'Bugün' : d === ds(dn(now()) - 1) ? 'Dün' : fd(d)} ne farklıydı?` : 'Her zamanki günüm', `<div class="ogs" id="og-s"></div><p class="mut sm" id="og-h"></p><ul class="ls" id="og-l"></ul>
+<label>${d ? 'Fazladan yediğini ekle' : 'Yemek ekle'}<input class="i" id="og-q" data-i="og:q" autocomplete="off" placeholder="yumurta, döner, muz" enterkeyhint="search"></label><ul class="ls" id="og-r" style="margin-top:8px;border-top:0"></ul><p id="og-e" role="alert" style="font-weight:700"></p>
+<div class="ogk"><button class="b w" data-a="ogS">${d ? 'Kaydet' : 'Bu benim her zamanki günüm'}</button></div>`, true, () => render()); ogC(); ogR();
+  }
+  function ogC() {
+    const o = ogT(og.L), Z = ST(), T = og.d ? K.dayTarget(Z, og.d) : { kcal: Z.profile.kcal, p: K.dayTarget(Z, now()).p }, f = r10(o.k - T.kcal);
+    $('#og-s').innerHTML = `<span class="n">${nf(r10(o.k))}</span> kcal <span class="n">${nf(o.p)}</span> g protein`;
+    $('#og-h').textContent = !og.L.length ? (og.d ? 'Henüz her zamanki günün yok. O gün yediklerini ekle.' : 'Sıradan bir günde ne yiyorsan onu ekle. Sonra her sabah tek dokunuş yetecek.') : og.d ? `O günün hedefi ${nf(T.kcal)} kcal. Yemediğini sıfırla, fazlayı ekle.` : `Hedefin ${nf(T.kcal)} kcal ve ${nf(T.p)} g protein. ${Math.abs(f) <= 60 ? 'Tam hedefinde.' : `${nf(Math.abs(f))} kcal ${f > 0 ? 'fazlası' : 'eksiği'} var.`}`;
+    $('#og-l').innerHTML = og.L.map((q, i) => `<li><div class="r"${q.a ? '' : ' style="opacity:.5"'}><span><b>${esc(q.n)}</b><small>${q.o ? esc(q.o) + (q.a > 0 && q.a !== 1 ? ' × ' + nf(q.a, q.a % 1 ? 1 : 0) : '') + ', ' : ''}${nf(q.k * (q.a || 1))} kcal, ${nf(q.p * (q.a || 1))} g</small></span><span class="ad"><button data-a="ogA:${i}:-0.5" aria-label="${esc(q.n)} azalt">−</button><span class="n">${nf(q.a, q.a % 1 ? 1 : 0)}</span><button data-a="ogA:${i}:0.5" aria-label="${esc(q.n)} artır">+</button></span></div></li>`).join('');
+  }
+  const ogB = () => [...ogL(ST().profile.sk), ...BES];
+  function ogR() {
+    const q = kuc(og.q.trim()), sk = ogL(ST().profile.sk), A = q ? ogB().filter((x, i, a) => kuc(x.n).includes(q) && a.findIndex(y => y.n === x.n) === i).sort((a, b) => kuc(b.n).startsWith(q) - kuc(a.n).startsWith(q)) : sk; og.A = A.slice(0, 8);
+    $('#og-r').innerHTML = og.A.map((x, i) => `<li><button class="r" data-a="ogE:${i}"><span><b>${esc(x.n)}</b><small>${x.o ? esc(x.o) + ', ' : ''}${nf(x.p)} g protein</small></span><span class="n">${nf(x.k)}</span></button></li>`).join('') + (q ? `<li><div class="ek"><b>${esc(og.q.trim())}</b><small class="mut sm">Listede yoksa kendin yaz.</small><div class="two"><input class="i" id="og-k" inputmode="numeric" autocomplete="off" aria-label="Kalori" placeholder="kcal"><input class="i" id="og-p" inputmode="numeric" autocomplete="off" aria-label="Protein" placeholder="protein g"></div><div class="row" style="margin-top:8px"><button class="b o" data-a="ogY">Ekle</button>${ask ? '<button class="lk" data-a="ogC">Claude hesaplasın</button>' : ''}</div></div></li>` : '');
+  }
+  function ogEk(x) { const e = og.L.find(q => q.n === x.n && q.k === x.k); if (e) e.a = Math.min(20, e.a + 1); else og.L.push({ n: String(x.n).slice(0, 60), o: x.o ? String(x.o).slice(0, 40) : '', k: Math.round(x.k), p: Math.round(x.p || 0), a: 1 }); }
+  const ogZ = () => { og.q = ''; $('#og-q').value = ''; $('#og-e').textContent = ''; ogC(); ogR(); };
+  function yaz(d, k, p) { const o = S.days[d] || {}, e = { kcal: o.kcal ?? null, p: o.p ?? null }; save('days', d, { kcal: k, ...(p != null || o.p != null ? { p: p ?? null } : {}) }); return () => save('days', d, e); }
+  function sabKy() { if (sabW == null) return null; const t = now(), o = (S.days[t] || {}).w ?? null; save('days', t, { w: sabW }); sabW = null; return () => save('days', t, { w: o }); }
+  const bitir = (m, L) => { const f = L.filter(Boolean); wcur(); LS.set(KEY, S); render(); scrollTo(0, 0); toast(m, () => { f.forEach(g => g()); wcur(); LS.set(KEY, S); }); };
   /* Geçmiş günleri topluca gir */
   function vBack() {
     const t = now(), D = Array.from({ length: 21 }, (_, i) => ds(dn(t) - 1 - i));
@@ -978,14 +1125,13 @@ ${needW ? `<div class="two"><label>Bel (cm) <small>haftada 1</small><input class
   /* Cetvel: 0,1 kg = 9 px */
   const R0 = 40, R1 = 160;
   const ruler = (v, on) => `<div class="kg"><button data-a="rl:-1" aria-label="0,1 azalt">−</button><input id="rn" inputmode="decimal" aria-label="Kilo" autocomplete="off" value="${nf(v, 1)}" style="${on ? '' : 'opacity:.45'}"><button data-a="rl:1" aria-label="0,1 artır">+</button></div><div class="rl"><div class="rs" id="rs" tabindex="-1"><div class="rt" style="width:${(R1 - R0) * 90}px">${Array.from({ length: R1 - R0 + 1 }, (_, i) => `<span style="left:${i * 90}px"><b>${R0 + i}</b></span>`).join('')}</div></div></div>`;
-  let rlSet = null;
-  function rulerInit(v0, cb) {
-    const el = $('#rs'), n = $('#rn'); let mine = false, v = v0; const go = x => { mine = false; el.scrollLeft = Math.round((x - R0) * 90); };
+  function rulerInit(v0, cb, kok) { // kok: sabah ekranı açıkken pencerede ikinci bir cetvel olabilir
+    const el = $('#rs', kok), n = $('#rn', kok); let mine = false, v = v0; const go = x => { mine = false; el.scrollLeft = Math.round((x - R0) * 90); };
     const put = (x, from) => { v = Math.round(K.clamp(x, R0, R1) * 10) / 10; if (from !== 'n') n.value = nf(v, 1); n.style.opacity = 1; if (from !== 's') go(v); cb(v); };
     requestAnimationFrame(() => go(v0)); for (const e of ['pointerdown', 'touchstart', 'wheel']) el.addEventListener(e, () => mine = true, { passive: true });
     el.addEventListener('scroll', () => { if (mine) put(R0 + el.scrollLeft / 90, 's'); }, { passive: true });
     n.addEventListener('focus', () => { n.style.opacity = 1; n.select(); }); n.addEventListener('input', () => { const x = num(n.value); if (x >= R0 && x <= R1) put(x, 'n'); }); n.addEventListener('blur', () => { n.value = nf(v, 1); if (n.style.opacity == 1) cb(v); });
-    rlSet = d => put(v + d * .1);
+    n.parentNode.rl = d => put(v + d * .1);
   }
 
   /* ---------- Antrenman ---------- */
@@ -1048,11 +1194,31 @@ ${k ? `<div class="sets">${e.s.map((s, j) => `<button data-a="edset:${j}" aria-l
   const GK2 = { gogus: ['gogus', 'ustgogus'], kanat: ['kanat', 'teres'], ortasirt: ORT, onomuz: ['onomuz'], yanomuz: ['yanomuz'], arkaomuz: ['arkaomuz'], biceps: ['biceps', 'brakialis'], triceps: TRI, quad: QD, ham: HM, kalca: ['kalca', 'yankalca'], baldir: ['gastro', 'soleus'], karin: ['karin'] };
   const kasOf = (Z, id) => { if (HK[id]) return HK[id]; const m = exOf(Z, { id }).m, a = [], y = []; for (const k in m) (m[k] >= 1 ? a : y).push(...(GK2[k] || [])); return [a, y]; };
   const grp = ks => [...new Set(ks.map(k => KAS[k][2]))], gtx = ks => { const s = grp(ks).join(', '); return s ? s[0].toLocaleUpperCase('tr') + s.slice(1) : ''; };
-  const AN = [.52, .016, .01], YR = [.8, .21, .012], BD = { el: null, ok: 0, ex: null, tap: null, L: [], lab: [], own: null };
+  const AN = [.52, .016, .01], YR = [.8, .21, .012], BD = { el: null, ok: 0, ex: null, tap: null, gx: null, L: [], lab: [], own: null };
   /* Seçilen gün: bugün yapılan (ya da süren) antrenman, bir program günü ya da geçmiş bir antrenman */
+  /* Gelişim: programdaki ve son 12 haftadaki hareketler, ana kaslarına göre gruplanır; aynı hareketlerle çalışan komşu kaslar tek satırdır */
+  const bas = s => s[0].toLocaleUpperCase('tr') + s.slice(1), GS = { up: ['güçleniyor', 3], up2: ['büyük ihtimalle güçleniyor', 3], ok: ['yerinde', 4], dn: ['geriliyor', 5], az: ['kayıt az', 6] };
+  function gelG(Z, t) {
+    const T = dn(t), M = {}, by = {}, ids = new Set([...Z.prog.days.flatMap(d => d.ex.map(r => r.id)), ...K.sesList(Z, t).filter(z => T - dn(z.d) < 84).flatMap(z => z.ex.map(e => e.id))]);
+    for (const id of ids) for (const k of kasOf(Z, id)[0]) if (KAS[k]) (M[KAS[k][2]] = M[KAS[k][2]] || new Set()).add(id); for (const n in M) { const k = [...M[n]].sort().join(); (by[k] = by[k] || []).push(n); }
+    return Object.entries(by).map(([k, n]) => ({ ad: bas(n.join(', ')), kn: n, ids: k.split(','), ks: Object.keys(KAS).filter(q => n.includes(KAS[q][2])) }));
+  }
+  function gel(Z, t) { const g = K.gelisim(Z, t, gelG(Z, t)); g.rows.sort((a, b) => (b.tot ?? -99) - (a.tot ?? -99) || b.set - a.set); return g; }
+  const gtx2 = q => pct(Math.round(q.tot), 0), hf = n => nf(n, Math.round(n * 10) % 10 ? 1 : 0);
+  /* Tek öneri: en az 8 haftalık kayıtta en yavaş ilerleyen kas. Yağ döneminde 1, diğerlerinde 2 set. */
+  function gelO(Z, t, g) {
+    const R = g.rows.filter(q => q.p != null && q.sp >= 6.9 && !g.rows.some(z => z !== q && q.ids.every(i => z.ids.includes(i)))), ek = Z.prog.ek || {}; if (R.length < 6) return null; const q = R.reduce((a, b) => b.p < a.p ? b : a), cut = Z.profile.phase === 'cut', n = cut ? 1 : 2;
+    if (q.pu > .85 || (g.al.p - q.p < .12 && q.st !== 'dn')) return { b: 'Geride kalan kasın yok. Programa dokunma.' };
+    const son = ek[q.kn[0]]; if (son && dn(t) - dn(son) < 35) return { b: `${q.ad} için set ekledin (${fd(son)}). ${fd(ds(dn(son) + 35))} günü yeniden bakarız.` };
+    if (Phi((-.2 - g.al.p) / g.al.se) > .7) return { b: 'Gücün genel olarak düşüyor. Tek kasa set eklemenin sırası değil, önce protein ve uyku.' };
+    if (q.set >= 10) return { q, b: `En yavaş ilerleyenin ${q.ad.toLocaleLowerCase('tr')}. Haftada ${hf(q.set)} seti var, daha fazlası gerekmez. Aynı kası başka bir hareketle dene.` };
+    if (!Z.prog.days.some(d => d.ex.some(e => q.ids.includes(e.id)))) return { q, b: `En yavaş ilerleyenin ${q.ad.toLocaleLowerCase('tr')}. Artık programında onu doğrudan çalıştıran hareket yok.` };
+    return { q, n, b: `En yavaş ilerleyenin ${q.ad.toLocaleLowerCase('tr')}: haftada ${hf(q.set)} set. ${n} set eklemeyi dene, 5 hafta sonra aynı kasa yeniden bakalım.${cut ? ' Yağ dönemindesin, o yüzden yalnız 1 set.' : ''}` };
+  }
   function bdData() {
     const { S: Z, t } = cur(), D = Z.prog.days, L = K.sesList(Z, t).filter(z => z.ex.length), td = L.filter(z => z.d === t).pop(), nx = nextDay(Z, t); let v = vBody.v; if (v == null || (v[0] === 's' && !Z.ses[v.slice(2)])) v = td ? 's:' + td.id : 'g:' + nx.day.id;
-    const ch = []; if (td) ch.push(['s:' + td.id, 'Bugün']); if (v[0] === 's' && !(td && v === 's:' + td.id)) ch.push([v, fk(Z.ses[v.slice(2)].d)]); for (const d of D) ch.push(['g:' + d.id, d.n]);
+    const ch = []; if (td) ch.push(['s:' + td.id, 'Bugün']); if (v[0] === 's' && !(td && v === 's:' + td.id)) ch.push([v, fk(Z.ses[v.slice(2)].d)]); for (const d of D) ch.push(['g:' + d.id, d.n]); ch.push(['x', 'Gelişim']);
+    if (v === 'x') { const g = gel(Z, t), w = Math.min(12, Math.max(1, Math.round(g.wk))), ol = g.rows.some(q => q.p != null); return { v, ch, Z, D, t, g, L: [], ti: ol ? `Son ${w} haftada kasların` : 'Kasların nasıl gelişiyor?', su: ol ? 'Aynı işi daha ağır yapabiliyorsan o kas güçleniyor.' : `Şu ana kadar ${g.kez ? g.kez + ' antrenman' : 'antrenman yok'}. İlk renkler için 5 hafta gerekiyor.` }; }
     if (v[0] === 's') { const z = Z.ses[v.slice(2)], n = z.ex.reduce((a, e) => a + e.s.length, 0); return { v, ch, Z, D, ti: z.d === t ? (z.open ? 'Bugün çalışıyor' : 'Bugün bunlar çalıştı') : `${fd(z.d)}, ${esc(z.n || dayN(Z, z.day))}`, su: z.open ? `${n} set yazdın. Kaslar set yazdıkça yanıyor.` : `${z.ex.length} hareket, ${n} set.`, L: z.ex.map(e => ({ id: e.id, n: e.s.length, k: e.k, day: z.day })) }; }
     const d = D.find(q => 'g:' + q.id === v) || D[0]; return { v, ch, Z, D, ti: `${esc(d.n)}${d.t ? ': ' + esc(d.t).toLocaleLowerCase('tr') : ''}`, su: `${d.ex.length} hareket, ${d.ex.reduce((a, r) => a + r.sets, 0)} set.`, L: d.ex.map(r => ({ id: r.id, n: null, k: r.sets, day: d.id })) };
   }
@@ -1060,29 +1226,43 @@ ${k ? `<div class="sets">${e.s.map((s, j) => `<button data-a="edset:${j}" aria-l
   function vBody() {
     const d = bdData(); BD.L = d.L; BD.d = d; if (BD.ex && !d.L.some(e => e.id === BD.ex)) BD.ex = null;
     return `<section class="bd"><div class="wrap">${head('Vücut')}<h1>${d.ti}</h1><p class="bs">${d.su}</p><div class="ch" role="group" aria-label="Gün">${d.ch.map(([v, l]) => `<button data-a="bdv" data-v="${v}" aria-pressed="${v === d.v}">${esc(l)}</button>`).join('')}</div></div></section>
-<div class="bg"><div class="bdw" id="bdH"></div><section class="sec bl"><div class="wrap"><div id="bdI" aria-live="polite"></div><ul class="ls" id="bdR"></ul><p class="mut sm" style="margin-top:14px">Kırmızı ana kas, turuncu yardımcı kas. Harekete dokun, yalnız onun kaslarını gör. Modeldeki bir kasa dokun, hangi hareketin çalıştırdığını söylesin.</p></div></section></div>`;
+<div class="bg"><div class="bdw" id="bdH"></div><section class="sec bl"><div class="wrap"><div id="bdI" aria-live="polite"></div><ul class="ls" id="bdR"></ul><p class="mut sm" style="margin-top:14px">${d.g ? !d.g.rows.some(q => q.p != null) ? '' : 'Yüzdeler, setlerinden hesaplanan güçteki değişim. Güç, kas büyümesinin dolaylı işareti; kasın kendisini ölçmez. Az kayıtlı kas, bütün vücudun eğilimine yakın gösterilir.' : 'Kırmızı ana kas, turuncu yardımcı kas. Harekete dokun, yalnız onun kaslarını gör. Modeldeki bir kasa dokun, hangi hareketin çalıştırdığını söylesin.'}</p></div></section></div>`;
   }
   function bdRows() {
-    const u = $('#bdR'), d = BD.d; if (!u) return; const all = BD.L.filter(e => e.n == null || e.n > 0), A0 = new Set(all.flatMap(e => kasOf(d.Z, e.id)[0])), Y0 = [...new Set(all.flatMap(e => kasOf(d.Z, e.id)[1]))].filter(k => !A0.has(k));
+    const u = $('#bdR'), d = BD.d; if (!u) return; if (d.g) return gelR(u, d); const all = BD.L.filter(e => e.n == null || e.n > 0), A0 = new Set(all.flatMap(e => kasOf(d.Z, e.id)[0])), Y0 = [...new Set(all.flatMap(e => kasOf(d.Z, e.id)[1]))].filter(k => !A0.has(k));
     u.innerHTML = BD.L.map(e => { const [a, y] = kasOf(d.Z, e.id); return `<li><button class="r" data-a="bx:${e.id}" aria-pressed="${BD.ex === e.id}"${e.n === 0 ? ' style="opacity:.55"' : ''}><span><b>${esc(nmOf(d.Z, e))}</b><small><i class="da"></i>${gtx(a)}</small>${y.length ? `<small><i class="dy"></i>${gtx(y)}</small>` : ''}</span><span class="n">${e.n == null ? e.k + ' set' : e.n < e.k ? `${e.n}/${e.k}` : e.n + ' set'}</span></button></li>`; }).join('');
     const I = $('#bdI'), e = BD.ex && BD.L.find(q => q.id === BD.ex), k = BD.tap && BD.tap.k; if (k) { const f = i => BD.L.filter(q => (q.n == null || q.n > 0) && kasOf(d.Z, q.id)[i].includes(k)).map(q => `${esc(nmOf(d.Z, q))} (${q.n ?? q.k} set)`), a = f(0), y = f(1), oth = d.D.filter(g => g.ex.some(r => kasOf(d.Z, r.id)[0].includes(k))).map(g => esc(g.n)); I.innerHTML = `<h2>${KAS[k][0]}</h2><p class="mut">${KAS[k][1]}.</p>${a.length ? `<p><i class="da"></i><b>Ana kas:</b> ${a.join(', ')}.</p>` : ''}${y.length ? `<p><i class="dy"></i><b>Yardımcı:</b> ${y.join(', ')}.</p>` : ''}${a.length || y.length ? '' : `<p>Bu antrenmanda hedef değil.${oth.length ? ` Ana kas olarak: ${oth.join(', ')}.` : ' Programında bu kası doğrudan çalıştıran hareket yok.'}</p>`}`; }
     else if (e) { const x = exOf(d.Z, { ...(rowOf(d.Z, e.day, e.id) || {}), id: e.id }), [a, y] = kasOf(d.Z, e.id); I.innerHTML = `<div class="row sp" style="margin:0"><h2>${esc(x.n)}</h2><button class="lk" data-a="bx:${e.id}">Hepsini göster</button></div><p><i class="da"></i><b>Ana kas:</b> ${grp(a).join(', ')}.</p>${y.length ? `<p><i class="dy"></i><b>Yardımcı:</b> ${grp(y).join(', ')}.</p>` : '<p class="mut">Tek kas grubu işi, belirgin yardımcı yok.</p>'}`; }
     else I.innerHTML = all.length ? `<p><i class="da"></i><b>Ana kaslar:</b> ${grp([...A0]).join(', ')}.</p>${Y0.length ? `<p><i class="dy"></i><b>Yalnız yardımcı:</b> ${grp(Y0).filter(g => !grp([...A0]).includes(g)).join(', ') || 'yok'}.</p>` : ''}` : '<h2>Henüz set yok</h2><p class="mut">İlk seti yazınca kasların burada yanmaya başlar.</p>';
   }
+  const gelS = () => { const g = BD.d && BD.d.g; return !g ? null : BD.tap ? g.rows.find(q => q.ks.includes(BD.tap.k)) || null : BD.gx != null ? g.rows.find(q => q.kn[0] === BD.gx) || null : null; };
+  function gelR(u, d) {
+    const g = d.g, Z = d.Z, sel = gelS(), I = $('#bdI'), ol = g.rows.some(q => q.p != null), cut = Z.profile.phase === 'cut';
+    u.innerHTML = !g.kez ? '' : g.rows.map(q => `<li><button class="r" data-a="gx:${q.kn[0]}" aria-pressed="${sel === q}"><span><b>${q.ad}</b><small>${[q.set ? `haftada ${hf(q.set)} set` : '', q.st === 'az' ? (q.kez ? `${Math.max(1, Math.min(4, Math.round(q.sp)))}/5 hafta kayıt` : 'henüz kayıt yok') : q.st === 'ok' ? '' : GS[q.st][0]].filter(Boolean).join(', ')}</small></span><span class="n"><i class="g${GS[q.st][1]}${q.st === 'up2' ? ' yr' : ''}"></i>${q.p == null ? '–' : q.st === 'ok' ? 'yerinde' : gtx2(q)}</span></button></li>`).join('');
+    if (BD.tap && !sel) { const k = BD.tap.k; I.innerHTML = `<h2>${KAS[k][0]}</h2><p class="mut">${KAS[k][1]}.</p><p>Programında ana kas olarak çalışmıyor, bu yüzden gelişimi ölçülmüyor.</p>`; return; }
+    if (sel) {
+      const x = sel.p == null ? `Söz söylemek için 5 haftalık kayıt gerekiyor, şu an ${sel.kez} antrenman var.` : `Son ${Math.max(1, Math.round(sel.sp))} haftada tahminim ${gtx2(sel)}, büyük ihtimalle ${pct(Math.round(sel.lo), 0)} ile ${pct(Math.round(sel.hi), 0)} arasında.${sel.st === 'ok' ? cut ? ' Yağ döneminde yerinde durmak da başarıdır.' : ' Henüz belirgin bir değişim yok.' : ''}`;
+      I.innerHTML = `<div class="row sp" style="margin:0"><h2>${sel.ad}</h2><button class="lk" data-a="gx">Hepsini göster</button></div><p><i class="g${GS[sel.st][1]}"></i><b>${bas(GS[sel.st][0])}.</b> ${x}</p><ul class="ls">${sel.ids.map(id => { const e = exOf(Z, { id }), h = K.hist(Z, id, d.t); const M = z => z.s.reduce((a, b) => K.e1(K.eff(e, b.w, Z), K.cap(b)) > K.e1(K.eff(e, a.w, Z), K.cap(a)) ? b : a), qy = h.length > 1 && (M(h[0]).q || 0) !== (M(h[h.length - 1]).q || 0), f = z => { const m = M(z); return `${kg(m.w)} × ${m.r}${qy ? ` (${m.q > 4 ? '4+' : m.q || 0} yedek)` : ''}`; }; return `<li><button class="r" data-a="ex:${id}"><span><b>${esc(e.n)}</b><small>${!h.length ? 'Henüz kaydı yok' : h.length < 2 ? f(h[0]) : `${f(h[0])}, şimdi ${f(h[h.length - 1])}`}</small></span></button></li>`; }).join('')}</ul>`; return;
+    }
+    if (!ol) { const i = ds(dn(g.ilk || d.t) + 35); I.innerHTML = `<h2>${fd(i)} civarı renklenmeye başlar</h2><p class="mut">Tek iyi gün gelişim değildir. Bir kasa “güçleniyor” demeden önce aynı hareketi 5 hafta görmem gerekiyor. Setlerini yazman yeterli.</p>${demo ? '' : '<button class="lk" data-a="gelD">Dolmuş halini örnek sporcuda gör</button>'}`; return; }
+    const n = a => g.rows.filter(q => a.includes(q.st)).length, o = gelO(Z, d.t, g), c = [[n(['up', 'up2']), 'güçleniyor', 3], [n(['ok']), 'yerinde', 4], [n(['dn']), 'geriliyor', 5], [n(['az']), 'kayıt az', 6]].filter(q => q[0]);
+    I.innerHTML = `<p class="gc">${c.map(q => `<span><i class="g${q[2]}"></i><b>${q[0]}</b> ${q[1]}</span>`).join('')}</p>${o ? `<div class="go"><p>${o.b}</p>${o.n && !demo ? `<button class="b k" data-a="gelE">${o.n} set ekle</button>` : ''}</div>` : g.wk < 8 ? '<p class="mut sm">Tek tek kas önerisi 8. haftadan sonra gelir.</p>' : ''}`; BD.o = o;
+  }
   /* Renkler, kamera, etiketler */
+  const GR = { up: [.02, .4, .09, .95], up2: [.05, .33, .1, .6], ok: [1, .56, .03, .8], dn: [.07, .13, .95, .95] };
   function bdApply(mv) {
-    if (!BD.ok) return; const Z = BD.d ? BD.d.Z : cur().S, F = BD.ex ? BD.L.filter(e => e.id === BD.ex) : BD.L, o = {}, R = {}; for (const e of F) { const w = e.n == null || e.n > 0 || BD.ex; kasOf(Z, e.id).forEach((ks, i) => ks.forEach(k => { const s = (w ? 2 : 0) + (i ? 0 : 1); R[k] = Math.max(R[k] ?? -1, s); })); } for (const k in R) o[k] = [...(R[k] % 2 ? AN : YR), R[k] > 1 ? 1 : .2]; if (BD.tap && !o[BD.tap.k]) o[BD.tap.k] = [.62, .55, .42, .8];
+    if (!BD.ok) return; if (BD.d && BD.d.g && !$('#bdH2')) { const o = {}, sel = gelS(); BD.R = {}; for (const q of BD.d.g.rows) if (GR[q.st]) for (const k of q.ks) o[k] = sel && sel !== q ? [...GR[q.st].slice(0, 3), .12] : GR[q.st]; for (const k of sel ? sel.ks : []) if (!o[k] || sel.st === 'az') o[k] = [.62, .55, .42, .8]; if (BD.tap && !sel) o[BD.tap.k] = [.62, .55, .42, .8]; B3.paint(o, sel || BD.tap ? 1 : 0); bdLab(); if (mv) { if (sel) B3.look(sel.ks, 1.5); else B3.reset(.42); } return; } const Z = BD.d ? BD.d.Z : cur().S, F = BD.ex ? BD.L.filter(e => e.id === BD.ex) : BD.L, o = {}, R = {}; for (const e of F) { const w = e.n == null || e.n > 0 || BD.ex; kasOf(Z, e.id).forEach((ks, i) => ks.forEach(k => { const s = (w ? 2 : 0) + (i ? 0 : 1); R[k] = Math.max(R[k] ?? -1, s); })); } for (const k in R) o[k] = [...(R[k] % 2 ? AN : YR), R[k] > 1 ? 1 : .2]; if (BD.tap && !o[BD.tap.k]) o[BD.tap.k] = [.62, .55, .42, .8];
     B3.paint(o, BD.ex || BD.tap && !R[BD.tap.k] ? 1 : 0); BD.R = R; bdLab(); if (mv) { if (BD.ex) B3.look(kasOf(Z, BD.ex)[0], 1.5); else B3.reset(bdYaw(R)); }
   }
   const bdYaw = R => { let f = 0, b = 0; for (const k in R) if (R[k] === 3 && B3.M.at[k]) B3.M.at[k].d[1] > 0 ? b++ : f++; return b > f * 1.6 ? Math.PI + .42 : .42; };
   function bdLab() { // etiketler: ana kas grupları, tek harekette yardımcılar da; dokunulan kas tek başına
-    const M = B3.M, G = {}; if (BD.tap) { const k = BD.tap.k; G[k] = { t: KAS[k][0], c: BD.R[k] == null ? 2 : BD.R[k] % 2 ? 0 : 1, ks: [k], sag: BD.tap.sag }; } else for (const k in BD.R) { const a = BD.R[k] % 2, g = KAS[k][2]; if (BD.R[k] < 2 || !M.at[k] || !M.at[k].p || (!a && !BD.ex)) continue; const id = g + a; if (!a && G[g + 1]) continue; (G[id] = G[id] || { t: g[0].toLocaleUpperCase('tr') + g.slice(1), c: a ? 0 : 1, ks: [] }).ks.push(k); if (a) delete G[g + 0]; }
-    const w = $('.bdl', BD.el), L = Object.values(G).sort((a, b) => a.c - b.c).slice(0, 9); w.innerHTML = '<svg></svg>' + L.map(q => `<span class="k${q.c}">${q.t}</span>`).join(''); BD.lab = L.map((q, i) => ({ ...q, e: w.children[i + 1], w: 0 })); BD.lab.forEach(q => q.w = q.e.offsetWidth); B3.wake();
+    const M = B3.M, G = {}, gg = !$('#bdH2') && BD.d && BD.d.g; if (gg) { const sel = gelS(); if (BD.tap && !sel) G.t = { t: KAS[BD.tap.k][0], c: 2, ks: [BD.tap.k], sag: BD.tap.sag }; else for (const q of sel ? [sel] : gg.rows.filter(q => q.p != null)) G[q.kn[0]] = { t: bas(q.kn[0]) + (q.p == null || q.st === 'ok' ? '' : ' ' + gtx2(q)), c: GS[q.st][1], ks: q.ks, sag: BD.tap ? BD.tap.sag : null }; } else if (BD.tap) { const k = BD.tap.k; G[k] = { t: KAS[k][0], c: BD.R[k] == null ? 2 : BD.R[k] % 2 ? 0 : 1, ks: [k], sag: BD.tap.sag }; } else for (const k in BD.R) { const a = BD.R[k] % 2, g = KAS[k][2]; if (BD.R[k] < 2 || !M.at[k] || !M.at[k].p || (!a && !BD.ex)) continue; const id = g + a; if (!a && G[g + 1]) continue; (G[id] = G[id] || { t: g[0].toLocaleUpperCase('tr') + g.slice(1), c: a ? 0 : 1, ks: [] }).ks.push(k); if (a) delete G[g + 0]; }
+    const w = $('.bdl', BD.el), L = Object.values(G).sort((a, b) => a.c - b.c).slice(0, gg ? 16 : 9); w.innerHTML = '<svg></svg>' + L.map(q => `<span class="k${q.c}">${q.t}</span>`).join(''); BD.lab = L.map((q, i) => ({ ...q, e: w.children[i + 1], w: 0 })); BD.lab.forEach(q => q.w = q.e.offsetWidth); B3.wake();
   }
   function bdView(v, dur) { // dur: kamera durdu; o zaman etiketin gösterdiği kas gerçekten görünüyor mu diye bak
     const M = B3.M, W = BD.el.clientWidth, H = BD.el.clientHeight, on = []; if (!BD.lab.length) return;
     for (const q of BD.lab) { let b = null; for (const k of q.ks) { const o = M.at[k]; if (!o || !o.p) continue; for (const m of q.sag == null ? [1, -1] : [q.sag ? 1 : -1]) { const n = o.n || o.d, f = n[0] * m * v.f[0] + n[1] * v.f[1] + n[2] * v.f[2], s = f + (q.side === k + m ? .12 : 0); if (!b || s > b.s) b = { s, f, k, m, p: [o.p[0] * m, o.p[1], o.p[2]] }; } } if (!b || b.f < .16 && q.sag == null) { q.e.style.opacity = 0; continue; } q.side = b.k + b.m; const [x, y] = B3.proj(b.p, v); if (!dur) q.occ = 0; else if (q.occ !== 1) { const h = B3.hit(x, y); q.occ = h && KAS[h.k] && q.ks.some(k => KAS[k][2] === KAS[h.k][2]) ? 2 : 1; } if (q.occ === 1) { q.e.style.opacity = 0; continue; } if (y < 4 || y > H - 4 || x < 4 || x > W - 4) { q.e.style.opacity = 0; continue; } on.push({ q, x, y, l: x < W / 2 }); }
-    let svg = ''; for (const l of [true, false]) { const a = on.filter(o => o.l === l).sort((p, q) => p.y - q.y), g = 25; let y = 10; a.forEach((o, i) => { o.t = Math.max(y, Math.min(o.y - 11, H - 46 - (a.length - 1 - i) * g)); y = o.t + g; }); for (const o of a) { const w = o.q.w, x = l ? 12 : W - 12 - w, e = l ? x + w + 5 : x - 5, m = o.t + 11, c = ['#ff5a45', '#ffab2e', '#e9dfc8'][o.q.c]; o.q.e.style.opacity = 1; o.q.e.style.transform = `translate(${x.toFixed(1)}px,${o.t.toFixed(1)}px)`; svg += `<path d="M${e.toFixed(1)} ${m.toFixed(1)}L${(e + (o.x - e) * .35).toFixed(1)} ${m.toFixed(1)}L${o.x.toFixed(1)} ${o.y.toFixed(1)}" fill="none" stroke="${c}" stroke-width="1.500" opacity=".9"/><circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="3" fill="${c}" stroke="#17140d"/>`; } }
+    let svg = ''; for (const l of [true, false]) { const a = on.filter(o => o.l === l).sort((p, q) => p.y - q.y), g = 25; let y = 10; a.forEach((o, i) => { o.t = Math.max(y, Math.min(o.y - 11, H - 46 - (a.length - 1 - i) * g)); y = o.t + g; }); for (const o of a) { const w = o.q.w, x = l ? 12 : W - 12 - w, e = l ? x + w + 5 : x - 5, m = o.t + 11, c = ['#ff5a45', '#ffab2e', '#e9dfc8', '#5fd07f', '#ffca28', '#8fa2ff', '#e9dfc8'][o.q.c]; o.q.e.style.opacity = 1; o.q.e.style.transform = `translate(${x.toFixed(1)}px,${o.t.toFixed(1)}px)`; svg += `<path d="M${e.toFixed(1)} ${m.toFixed(1)}L${(e + (o.x - e) * .35).toFixed(1)} ${m.toFixed(1)}L${o.x.toFixed(1)} ${o.y.toFixed(1)}" fill="none" stroke="${c}" stroke-width="1.500" opacity=".9"/><circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="3" fill="${c}" stroke="#17140d"/>`; } }
     $('.bdl svg', BD.el).innerHTML = svg;
   }
   // Sahne, başlık ile alt menü arasına sığsın: küçük telefonda da ayaklar menünün altında kalmaz
@@ -1090,7 +1270,7 @@ ${k ? `<div class="sets">${e.s.map((s, j) => `<button data-a="edset:${j}" aria-l
   addEventListener('resize', () => { if (tab === 'vucut' && !scrollY) bdFit(); });
   async function bdMount(h) {
     if (!h) return; if (h.id === 'bdH') bdFit(); bdRows(); const say = x => { const m = $('#bdM', BD.el); if (m) m.innerHTML = x; };
-    if (!BD.el) { const d = BD.el = document.createElement('div'); d.id = 'bdS'; d.innerHTML = '<p id="bdM" role="status"></p><div class="bdl"><svg></svg></div><p id="bdT">Döndür, yakınlaştır, kasa dokun</p><div class="bdb"><button data-a="bt:0">Ön</button><button data-a="bt:1">Arka</button></div>'; h.append(d); BD.gl = B3.mount(d); B3.onTap = q => { const k = q && KAS[q.k] ? q.k : null; BD.tap = k && !(BD.tap && BD.tap.k === k) ? { k, sag: q.sag } : null; bdRows(); bdApply(false); if ($('#kasT') && BD.tap) $('#kasT').innerHTML = `<p><b>${KAS[k][0]}</b><br><span class="mut">${KAS[k][1]}</span></p>`; else kasTxt(); }; B3.onView = bdView; B3.onDown = () => { const q = $('#bdT', d); if (q) q.remove(); }; } else h.append(BD.el);
+    if (!BD.el) { const d = BD.el = document.createElement('div'); d.id = 'bdS'; d.innerHTML = '<p id="bdM" role="status"></p><div class="bdl"><svg></svg></div><p id="bdT">Döndür, yakınlaştır, kasa dokun</p><div class="bdb"><button data-a="bt:0">Ön</button><button data-a="bt:1">Arka</button></div>'; h.append(d); BD.gl = B3.mount(d); B3.onTap = q => { const k = q && KAS[q.k] ? q.k : null; BD.tap = k && !(BD.tap && BD.tap.k === k) ? { k, sag: q.sag } : null; BD.gx = null; bdRows(); bdApply(false); if (!$('#kasT')) return; if (BD.tap) $('#kasT').innerHTML = `<p><b>${KAS[k][0]}</b><br><span class="mut">${KAS[k][1]}</span></p>`; else kasTxt(); }; B3.onView = bdView; B3.onDown = () => { const q = $('#bdT', d); if (q) q.remove(); }; } else h.append(BD.el);
     if (!BD.gl) return say('Bu cihaz 3B görüntüyü açamadı. Kas listesi aşağıda.');
     if (!BD.ok) { say('Vücut yükleniyor…'); try { await B3.load('vucut.png'); B3.init(); BD.ok = 1; say(''); B3.cam.yaw = 2.7; bdApply(true); } catch { say('Model inmedi. <button class="lk" data-a="bdRe">Yeniden dene</button>'); } } else { bdApply(!!BD.mv); B3.wake(); } BD.mv = 0;
   }
@@ -1176,6 +1356,7 @@ ${et && et.plan && c.age >= 14 && c.r ? `<p class="lead"><b>${kg(P.gw)} kilo: ta
   function vSet() {
     const { S: Z, t } = cur(), P = Z.profile; open('Ayarlar', `${demo ? '<p class="mut">Örnek sporcudasın. Ayarlar kendi verine dönünce açılır.</p>' : `
 <h3>Dönem ve hedef</h3>${chips('sph', [['cut', 'Yağ yak'], ['hold', 'Koru'], ['bulk', 'Kas kazan']], P.phase)}<div class="two"><label>Hedef kilo<input class="i" id="se-gw" data-i="se:gw" inputmode="decimal" value="${P.gw ? kg(P.gw) : ''}"></label><label>Günlük kcal hedefi<input class="i" id="se-kcal" data-i="se:kcal" inputmode="numeric" value="${P.kcal}"></label><label>Protein, kilo başına g<input class="i" id="se-pk" data-i="se:pk" inputmode="decimal" value="${kg(P.pk || 2)}"></label><label>Vardiya saati başına kcal<input class="i" id="se-kph" data-i="se:kph" inputmode="numeric" value="${K.kph(Z)}"></label></div><p class="mut sm" style="margin-top:8px">Vardiya rakamı bir varsayım: e-bisiklette sürme ve bekleme karışık. Toplam yakımını tartın düzeltir; bu rakam yalnızca kaloriyi günlere dağıtır.</p>
+<h3>Her zamanki günüm</h3><p class="mut sm">${ogT(P.og).k >= 900 ? `${nf(r10(ogT(P.og).k))} kcal, ${nf(ogT(P.og).p)} g protein.` : 'Sıradan bir günde yediklerini bir kez yaz, sonra her sabah tek dokunuş yeter.'}</p><div class="row" style="margin-top:8px"><button class="b o" data-a="ogO">${ogT(P.og).k >= 900 ? 'Düzenle' : 'Kur'}</button></div>
 <h3>Program</h3><div class="row" style="margin-top:8px"><button class="b o" data-a="prog">Programı düzenle</button></div>
 <h3>REVIZE’den geçmişini getir</h3><p class="mut sm">REVIZE’de seansı aç, “Excel için kopyala” de, buraya yapıştır. Birden fazla seansı alt alta koyabilirsin. JSON da olur.</p><textarea class="i" id="im" aria-label="REVIZE çıktısı"></textarea><div class="row" style="margin-top:8px"><button class="b o" data-a="imp">İçe al</button><span id="im-s" role="status"></span></div>`}
 <h3>Örnek sporcu</h3><p class="mut sm">Sanal bir sporcunun 12 haftası. Süreyi kaydır, hükmün nasıl değiştiğini izle.</p><div class="row" style="margin-top:8px"><button class="b o" data-a="${demo ? 'demoX' : 'demo'}">${demo ? 'Kendi verime dön' : 'Örneği aç'}</button></div>
@@ -1186,7 +1367,7 @@ ${et && et.plan && c.age >= 14 && c.r ? `<p class="lead"><b>${kg(P.gw)} kilo: ta
 ${demo ? '' : verH()}`, true); if (PWA && !demo) hazirMi().then(x => { const e = $('#cd'); if (e) e.textContent = x ? 'Hazır. Uygulama ve 3B kas modeli telefonda, internet olmadan açılır.' : 'Henüz hazır değil. İnternet varken bir dakika açık bırak.'; });
     $('#bench').innerHTML = `<p class="mut sm" style="margin-top:10px">${BENCH}</p>`;
   }
-  const BENCH = '1.000 sanal sporcuda sınandı; bunlar gerçek insan değil. 4 haftada gerçek yakımı ortanca 135 kcal hatayla buldu, hazır formülün hatası 340. 6-12. haftalarda sporcular zamanın %85’inde hedef hızdaydı; kaloriyi hiç ayarlamayan hesaplayıcıda bu %51.';
+  const BENCH = '1.000 sanal sporcuda sınandı; bunlar gerçek insan değil. 4 haftada gerçek yakımı ortanca 135 kcal hatayla buldu, hazır formülün hatası 340. 6-12. haftalarda sporcular zamanın %86’sında hedef hızdaydı; kaloriyi hiç ayarlamayan hesaplayıcıda bu %51.';
   function vProg(k) {
     const Z = ST(), D = Z.prog.days, i = vProg.i = K.clamp(k ?? vProg.i ?? 0, 0, D.length - 1), d = D[i];
     open('Program', `${chips('pd', D.map((q, j) => [j, esc(q.n)]), i)}<label>Günün adı<input class="i" id="pg-n" data-i="pg:n" value="${esc(d.n)}" maxlength="24"></label><ul class="ls">${d.ex.map((r, j) => { const e = exOf(Z, r); return `<li style="padding:10px 0"><div style="display:flex;align-items:center;gap:8px"><b style="flex:1">${esc(e.n)}</b><button class="ic" data-a="pgu:${j}" aria-label="Yukarı taşı" ${j ? '' : 'disabled style="opacity:.25"'}><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="4"><path d="M5 17l8-9 8 9"/></svg></button><button class="ic" data-a="pgx:${j}" aria-label="Çıkar">${I.x}</button></div><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px">${[['sets', 'Set', r.sets], ['lo', 'En az', e.lo], ['hi', 'En çok', e.hi], ['inc', 'Artış', kg(e.inc)], ['rest', 'Ara, sn', e.rest]].map(([f, l, v]) => `<label class="sm" style="margin:0;font-weight:400">${l}<input class="i" id="pg-${j}-${f}" data-i="pr:${j}:${f}" inputmode="decimal" style="height:46px;font-size:22px;border-width:2px;margin-top:2px;padding:0 6px" value="${v}"></label>`).join('')}</div></li>`; }).join('')}</ul>
@@ -1213,7 +1394,7 @@ ${demo ? '' : verH()}`, true); if (PWA && !demo) hazirMi().then(x => { const e =
     if (kapi) { $('#n').style.display = 'none'; m.className = 'ob'; m.innerHTML = vKur(); return; }
     uyanik(); if (!ready && !demo) { ob = ob || obNew(); $('#n').style.display = 'none'; m.className = 'ob'; m.innerHTML = vOb(); if (ob.s === 0) { settle(0, ob.w, true); rulerInit(ob.w, v => { ob.w = v; const x = $('#tw'); if (x) { $('#kn').innerHTML = kantar({ w: v, gw: ob.gw, tl: [] }); pose(0, v); } }); } return; }
     m.className = tab; $('#n').style.display = tab === 'ses' ? 'none' : ''; $$('#n button').forEach(b => b.dataset.a === 'tab:' + tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-    m.innerHTML = { bugun: vHome, gym: vGym, ses: vSes, kanit: vKanit, vucut: vBody }[tab](); if (tab === 'vucut') bdMount($('#bdH')); if (tab === 'bugun') settle(7 * live.tilt, live.c.W, fast);
+    m.innerHTML = { bugun: vHome, gym: vGym, ses: vSes, kanit: vKanit, vucut: vBody }[tab](); if (tab === 'vucut') bdMount($('#bdH')); if (tab === 'bugun') { settle(7 * live.tilt, live.c.W, fast); if ($('.sab')) { if (sabW != null) settle(0, sabW, true); if ($('#rs')) rulerInit(sabW ?? (live.c.raw ? live.c.raw.v : live.c.W), v => { if (!$('#sbk')) return; const c = live.c, P = ST().profile; sabW = v; cancelAnimationFrame(raf); $('#kn').innerHTML = kantar({ w: v, gw: P.phase === 'hold' ? null : P.gw, tl: c.tl }); pose(0, v); const b = $('#sbk'); b.hidden = b.disabled = false; $('#sbi').textContent = ''; }); } }
     if (demo) { $('#dm b').textContent = `Örnek sporcu, ${Math.floor((dn(demo.t) - dn(demo.S.profile.start)) / 7) + 1}. hafta`; $('#dr').value = dn(demo.t); } scrollTo(0, y); const f = PWA && $('.fld,.bd,.sec', m); if (f) $('meta[name=theme-color]').content = getComputedStyle(f).backgroundColor;
   }
   // Antrenman ekranındayken telefon kendiliğinden kilitlenmesin
@@ -1238,16 +1419,23 @@ ${demo ? '' : verH()}`, true); if (PWA && !demo) hazirMi().then(x => { const e =
 
   /* ---------- Dokunuşlar ---------- */
   const A = {
-    close, kapiX() { kapi = false; render(); telefon(); }, tab: n => { vGym.i = null; if (n === 'vucut' && tab !== 'vucut') { vBody.v = null; BD.ex = BD.tap = null; BD.mv = 1; } to(n); }, set: vSet, why() { const v = live; open('Neden?', `<p class="lead" style="margin:0"><b>${v.ti}</b></p><h3>Veri</h3><ul class="pt">${v.veri.map(x => `<li>${x}</li>`).join('')}</ul>${v.c.r && v.c.iN >= 8 ? `<p class="mut sm" style="margin-top:8px">Kabaca sağlama: günde ${nf(v.c.iAvg)} yedin, haftada ${nf(Math.abs(v.c.r.k), 2)} kg ${v.c.r.k < 0 ? 'verdin' : 'aldın'}. ${nf(v.c.iAvg)} ${v.c.r.k < 0 ? '+' : '−'} ${nf(Math.abs(v.c.r.k) * 1100)} = ${nf(v.c.iAvg - v.c.r.k * 1100)} kcal. Asıl hesap başlangıç tahminini, vardiyanı ve suyu da tartar.</p>` : ''}${v.kural ? `<h3>Kural</h3><p>${v.kural}</p>` : ''}${v.src && v.src.length ? `<h3>Dayanak</h3><ul class="pt">${srcH(v.src)}</ul>` : ''}`); },
+    close, kapiX() { kapi = false; render(); telefon(); }, tab: n => { vGym.i = null; if (n === 'vucut' && tab !== 'vucut') { vBody.v = null; BD.ex = BD.tap = BD.gx = null; BD.mv = 1; } to(n); }, set: vSet, why() { const v = live; open('Neden?', `<p class="lead" style="margin:0"><b>${v.ti}</b></p><h3>Veri</h3><ul class="pt">${v.veri.map(x => `<li>${x}</li>`).join('')}</ul>${v.c.r && v.c.iN >= 8 ? `<p class="mut sm" style="margin-top:8px">Kabaca sağlama: günde ${nf(v.c.iAvg)} yedin, haftada ${nf(Math.abs(v.c.r.k), 2)} kg ${v.c.r.k < 0 ? 'verdin' : 'aldın'}. ${nf(v.c.iAvg)} ${v.c.r.k < 0 ? '+' : '−'} ${nf(Math.abs(v.c.r.k) * 1100)} = ${nf(v.c.iAvg - v.c.r.k * 1100)} kcal. Asıl hesap başlangıç tahminini, vardiyanı ve suyu da tartar.</p>` : ''}${v.kural ? `<h3>Kural</h3><p>${v.kural}</p>` : ''}${v.src && v.src.length ? `<h3>Dayanak</h3><ul class="pt">${srcH(v.src)}</ul>` : ''}`); },
     src(k) { open('Dayanak', `<ul class="pt">${srcH(k === 'all' ? Object.keys(SRC) : k.split(','))}</ul><p class="mut sm" style="margin-top:16px">Künyeler ve özetler PubMed’den doğrulandı, Aralık 2026.</p>`); },
     apply() { if (demo) return toast('Örnek sporcu bu kararı uyguladı. Süreyi ilerletip sonucunu gör.'); const v = live, D = K.at(S, now()).profile, u = Date.now(); Object.assign(S.profile, { kcal: D.kcal, phase: D.phase, kSince: D.kSince || null, dl: D.dl || null }); const P0 = clone(S.profile), id = K.apply(S, v, now(), u); save('dec', id, S.dec[id]); save('profile', null, S.profile); render(); scrollTo(0, 0); toast(v.act ? `Hedef ${nf(S.profile.kcal)} kcal oldu. Deftere yazıldı.` : 'Deftere yazıldı. 7 gün sonra bakacağız.', () => { save('dec', id, { del: 1 }); save('profile', null, P0); }); },
-    ck: k => demo ? toast('Örnek veri. Kendi tartını girmek için örnekten çık.') : ckOpen(k), day: d => demo ? null : ckOpen(null, d), rl: d => rlSet && rlSet(+d),
+    ye(x, d) { const b = normal(S, d), k = Math.max(900, b.k + +x), w = sabW; bitir(`${d === now() ? 'Bugün' : d === ds(dn(now()) - 1) ? 'Dün' : fd(d)} ${nf(k)} kcal yazıldı.${w != null ? ` Kilon ${nf(w, 1)}.` : ''}`, [sabKy(), yaz(d, k, b.p == null ? null : x < 0 ? Math.round(b.p * k / b.k) : b.p)]); },
+    yeH() { const t = now(), T = dn(t), G = []; for (let i = 2; i <= 7; i++) { const d = ds(T - i); if (d >= S.profile.start && (S.days[d] || {}).kcal == null) { const b = normal(S, d); G.push([d, b.k, b.p]); } } bitir(`${G.length} gün yazıldı.`, G.map(g => yaz(...g))); },
+    sabK() { const w = sabW; if (w != null) bitir(`Kilon ${nf(w, 1)} yazıldı.`, [sabKy()]); }, sabX() { LS.set(KEY + '.sab', now()); sabW = null; render(); scrollTo(0, 0); },
+    ogO: () => ogO(), ogG: d => ogO(d), ogA(i, x) { const q = og.L[+i]; q.a = Math.max(0, Math.min(20, q.a + +x)); if (!q.a && !og.d) og.L.splice(+i, 1); ogC(); }, ogE(i) { ogEk(og.A[+i]); ogZ(); },
+    ogY() { const n = og.q.trim(), k = num($('#og-k').value), p = num($('#og-p').value) || 0; if (!(k > 0 && k <= 5000) || p < 0 || p * 4 > k * 1.15 + 10) { $('#og-e').textContent = k > 0 ? 'Protein bu kaloriye sığmıyor, sayıları kontrol et.' : 'Kalorisini yaz.'; return; } const x = { n, o: '', k: Math.round(k), p: Math.round(p) }; save('profile', null, { sk: [x, ...ogL(S.profile.sk).filter(q => q.n !== n)].slice(0, 24) }); ogEk(x); ogZ(); },
+    async ogC(_, __, el) { const x = og.q.trim(); if (!x) return; el.disabled = true; $('#og-e').textContent = 'Hesaplıyor…'; try { const r = await ask.json(`Aşağıda birinin yediği bir şey var. Kalorisini ve proteinini gerçekçi tahmin et. Miktar yoksa yetişkin erkek için tipik porsiyon al, yağı ve sosu ekle. Avustralya'da yaşıyor. Yalnızca şu JSON'u döndür: {"kalemler": [{"ad": "kısa ad", "miktar": "porsiyon", "kcal": tamsayı, "protein": tamsayı}]}\n\n${x.slice(0, 600)}`, { modelTier: 'default' }), L = (Array.isArray(r.kalemler) ? r.kalemler : []).filter(q => q && q.ad && +q.kcal > 0 && +q.kcal < 5000).slice(0, 12); if (!L.length) throw 0; if (!og || !$('#og-l')) return; L.forEach(q => ogEk({ n: q.ad, o: q.miktar, k: +q.kcal, p: +q.protein || 0 })); ogZ(); } catch (e) { const m = $('#og-e'); if (m) m.textContent = e && ['not_granted', 'sampling_disabled', 'not_declared'].includes(e.code) ? 'Claude’a izin verilmedi. Kalorisini elle yazabilirsin.' : 'Olmadı. Bir daha dene ya da elle yaz.'; el.disabled = false; } },
+    ogS() { const L = og.L.filter(q => q.a > 0), o = ogT(L), d = og.d; if (o.k < 900) { $('#og-e').textContent = `Toplam ${nf(r10(o.k))} kcal. 900’ün altındaki gün yarım kalmış sayılır, eksikleri ekle.`; return; } onClose = null; close(); if (!d) { const e = S.profile.og || null; return bitir(`Her zamanki günün ${nf(r10(o.k))} kcal.`, [(save('profile', null, { og: L }), () => save('profile', null, { og: e }))]); } bitir(`${fd(d)} için ${nf(r10(o.k))} kcal yazıldı.`, [sabKy(), yaz(d, r10(o.k), Math.round(o.p))]); },
+    ck: k => demo ? toast('Örnek veri. Kendi tartını girmek için örnekten çık.') : ckOpen(k), day: d => demo ? null : ckOpen(null, d), rl: (d, _, el) => el.parentNode.rl && el.parentNode.rl(+d),
     ch(k, v, el) {
       const on = x => { $$('[data-a^="ch:' + k + ':"]').forEach(b => b.setAttribute('aria-pressed', b === el && x)); }; const f = isNaN(+v) ? v : +v;
       if (k === 'sl' || k === 'sh') { ck[k] = ck[k] === f ? null : f; on(ck[k] != null); } else if (k === 'q') { inp.q = f; on(true); } else if (k === 'tr') { ob.tr = f; on(true); } else if (k === 'ph') { ob.ph = f; if (f === 'bulk' && ob.gw <= ob.w) ob.gw = Math.round(ob.w + 5); if (f === 'cut' && ob.gw >= ob.w) ob.gw = Math.round(ob.w * .93); render(); } else if (k === 'pd') vProg(f);
       else if (k === 'sph') { const { S: Z, t } = cur(); if (f === Z.profile.phase) return; const b = K.burn(Z, t).avg, kc = Math.max(K.floorK(Z, t), K.r50(b + { cut: -500, hold: 0, bulk: 250 }[f])); manual({ kcal: kc, p2: f }, `Dönem: ${{ cut: 'yağ yakma', hold: 'koruma', bulk: 'kas kazanma' }[f]}`); vSet(); onClose = render; }
     },
-    ckSave() { for (const [k, a, b, n] of [['kcal', 200, 9000, 'Kaloriyi'], ['p', 5, 500, 'Proteini'], ['wa', 50, 200, 'Bel ölçüsünü'], ['nk', 25, 70, 'Boyun ölçüsünü']]) if (ck[k] != null && !(ck[k] >= a && ck[k] <= b)) { $('#ck-' + k).focus(); return toast(`${n} kontrol et.`); } const q = {}; const o = S.days[ck.d] || {}; for (const k of ['w', 'sl', 'sh', 'wa', 'nk']) if (ck[k] != null) { if (ck[k] !== o[k]) q[k] = ck[k]; } else if (o[k] != null && k !== 'w') q[k] = null; if (Object.keys(q).length) save('days', ck.d, q); const y = S.days[ck.kd] || {}, z = {}; for (const k of ['kcal', 'p']) if ((ck[k] ?? null) !== (y[k] ?? null)) z[k] = ck[k]; if (Object.keys(z).length) save('days', ck.kd, z); if (q.w && ck.d < S.profile.start) save('profile', null, { start: ck.d, w0: q.w }); wcur(); LS.set(KEY, S); close(); render(); scrollTo(0, 0); },
+    ckSave() { for (const [k, a, b, n] of [['kcal', 200, 9000, 'Kaloriyi'], ['p', 5, 500, 'Proteini'], ['wa', 50, 200, 'Bel ölçüsünü'], ['nk', 25, 70, 'Boyun ölçüsünü']]) if (ck[k] != null && !(ck[k] >= a && ck[k] <= b)) { $('#ck-' + k).focus(); return toast(`${n} kontrol et.`); } const q = {}; const o = S.days[ck.d] || {}; for (const k of ['w', 'sl', 'sh', 'wa', 'nk']) if (ck[k] != null) { if (ck[k] !== o[k]) q[k] = ck[k]; } else if (o[k] != null && k !== 'w') q[k] = null; if (q.w && ck.d === now()) sabW = null; if (Object.keys(q).length) save('days', ck.d, q); const y = S.days[ck.kd] || {}, z = {}; for (const k of ['kcal', 'p']) if ((ck[k] ?? null) !== (y[k] ?? null)) z[k] = ck[k]; if (Object.keys(z).length) save('days', ck.kd, z); if (q.w && ck.d < S.profile.start) save('profile', null, { start: ck.d, w0: q.w }); wcur(); LS.set(KEY, S); close(); render(); scrollTo(0, 0); },
     back: vBack, backS() {
       const M = {}; let bad = ''; for (const e of $$('[data-bf]')) { const [k, d] = e.dataset.bf.split(':'), x = num(e.value), o = (S.days[d] || {})[k]; if (x == null) { if (o != null) (M[d] = M[d] || {})[k] = null; continue; } if (x === o) continue; if (k === 'w' ? x < 40 || x > 200 : k === 'kcal' ? x < 200 || x > 9000 : x < 5 || x > 500) { bad = bad || `${fd(d)} satırını kontrol et.`; e.style.borderColor = 'var(--red)'; continue; } (M[d] = M[d] || {})[k] = k === 'w' ? Math.round(x * 10) / 10 : Math.round(x); }
       if (bad) { $('#bf-e').textContent = bad; return; } for (const d in M) save('days', d, M[d]); const w = Object.keys(S.days).filter(d => S.days[d].w).sort(); if (w.length && w[0] < S.profile.start) save('profile', null, { start: w[0], w0: S.days[w[0]].w }); wcur(); LS.set(KEY, S); close(); render(); scrollTo(0, 0); },
@@ -1270,7 +1458,9 @@ ${demo ? '' : verH()}`, true); if (PWA && !demo) hazirMi().then(x => { const e =
     ses(id) { const { S: Z } = cur(), z = Z.ses[id]; open(`${esc(z.n || dayN(Z, z.day))}, ${fd(z.d)}`, `<ul class="ls">${z.ex.map(e => `<li><div class="r"><span><b>${esc(exOf(Z, { id: e.id }).n)}</b><small>${e.s.map(s => `${setT(null, s)}${s.q > 0 ? ' (' + (s.q > 4 ? '4+' : s.q) + ' kaldı)' : ''}`).join(', ')}</small></span></div></li>`).join('')}</ul><div class="row"><button class="b k" data-a="sesK:${id}">Çalışan kasları gör</button></div>${demo ? '' : `<div class="row"><button class="b o" data-a="reopen:${id}">Düzelt</button><button class="lk" data-a="delses:${id}">Sil</button></div>`}`); },
     reopen(id) { if (openSes()) return toast('Önce açık antrenmanı bitir.'); save('ses', id, { open: 1, i: 0, ro: Date.now() }); inp = null; close(); to('ses'); }, delses(id) { const o = clone(S.ses[id]); save('ses', id, { del: 1, ex: [] }); close(); render(); toast('Antrenman silindi.', () => { S.ses[id] = o; save('ses', id, { ...o, del: 0 }); }); },
     prog: () => vProg(), pgu: j => { pSave(p => { const a = p.days[vProg.i].ex; a.splice(j - 1, 0, a.splice(+j, 1)[0]); }); vProg(); }, pgx: j => { pSave(p => p.days[vProg.i].ex.splice(+j, 1)); vProg(); }, pgadd() { pSave(p => p.days.push({ id: 'g' + Date.now().toString(36), n: 'Gün ' + (p.days.length + 1), ex: [] })); vProg(ST().prog.days.length - 1); }, pgdel() { const o = clone(S.prog); pSave(p => p.days.splice(vProg.i, 1)); vProg(0); toast('Gün silindi.', () => { save('prog', null, o); vProg(0); }); },
-    kas(id) { const z = !id && openSes(), e = z && z[1].ex[z[1].i || 0]; kasOpen(id || e.id); }, sesK(id) { close(); vBody.v = 's:' + id; BD.ex = BD.tap = null; BD.mv = 1; to('vucut'); }, kasT(x) { BD.ex = +x ? BD.id : null; BD.tap = null; kasTxt(); bdApply(true); }, bx(id) { BD.ex = BD.ex === id ? null : id; BD.tap = null; bdRows(); bdApply(true); }, bt(k) { B3.reset(+k ? Math.PI - .001 : 0); }, bdv(_, __, el) { vBody.v = el.dataset.v; BD.ex = BD.tap = null; render(); bdApply(true); }, bdRe() { bdMount($('#bdH') || $('#bdH2')); },
+    kas(id) { const z = !id && openSes(), e = z && z[1].ex[z[1].i || 0]; kasOpen(id || e.id); }, sesK(id) { close(); vBody.v = 's:' + id; BD.ex = BD.tap = null; BD.mv = 1; to('vucut'); }, kasT(x) { BD.ex = +x ? BD.id : null; BD.tap = null; kasTxt(); bdApply(true); }, bx(id) { BD.ex = BD.ex === id ? null : id; BD.tap = null; bdRows(); bdApply(true); }, bt(k) { B3.reset(+k ? Math.PI - .001 : 0); }, gx(n) { BD.gx = BD.tap || BD.gx === n ? (BD.tap && n ? n : null) : n || null; BD.tap = null; bdRows(); bdApply(true); }, gelD() { A.demo('x'); A.play(); demo.t = ds(+$('#dr').max); tab = 'vucut'; vBody.v = 'x'; BD.ex = BD.tap = BD.gx = null; BD.mv = 1; render(true); scrollTo(0, 0); },
+    gelE() { const o = BD.o; if (!o || !o.n) return; const p0 = clone(S.prog), t = now(); let n = o.n; pSave(p => { const R = p.days.flatMap(d => d.ex.filter(e => o.q.ids.includes(e.id))).sort((a, b) => a.sets - b.sets); while (n > 0) { for (const e of R) if (n > 0) { e.sets++; n--; } } p.ek = { ...p.ek, [o.q.kn[0]]: t }; }); render(); toast(`${o.q.ad} için ${o.n} set programa eklendi.`, () => save('prog', null, { ...p0, ek: p0.ek || {} })); },
+    bdv(_, __, el) { vBody.v = el.dataset.v; BD.ex = BD.tap = BD.gx = null; render(); bdApply(true); }, bdRe() { bdMount($('#bdH') || $('#bdH2')); },
     own() { const n = $('#ow-n').value.trim(), m = $('#ow-m').value; if (!n) return $('#ow-n').focus(); const id = 'o' + Date.now().toString(36); pSave(p => { p.own = { ...p.own, [id]: { id, n, g: '', m: { [m]: 1 }, ty: 'mac', inc: 2.5, lo: 8, hi: 12, rest: 90, safe: true, cue: '' } }; p.days[vProg.i].ex.push({ id, sets: 3 }); }); vProg(); },
     imp() { const L = parseR($('#im').value.trim()), Z = S; let n = 0; for (const z of L) { const id = 'r' + z.d.replace(/-/g, '') + z.day; if (Z.ses[id] && !Z.ses[id].del) continue; save('ses', id, { ...z, n: dayN(Z, z.day), t0: 0, imp: 1, del: 0 }); n++; } $('#im-s').textContent = n ? `${n} antrenman, ${L.reduce((a, z) => a + z.ex.length, 0)} hareket geldi.` : L.length ? 'Bunlar zaten içeride.' : 'Okuyamadım. “Tarih” satırından başlayan metni olduğu gibi yapıştır.'; if (n) $('#im').value = ''; onClose = render; },
     async bak() {
@@ -1287,7 +1477,7 @@ ${demo ? '' : verH()}`, true); if (PWA && !demo) hazirMi().then(x => { const e =
     async copy() { const s = ozet(); try { await navigator.clipboard.writeText(s); toast('Özet kopyalandı.'); } catch { open('Özet', `<textarea class="i" id="oz" readonly aria-label="Özet" style="height:260px"></textarea>`); $('#oz').value = s; $('#oz').select(); } },
     ob(s) { s = +s; const o = ob, E = m => { $('#ob-e').textContent = m; }; o.t = 1; if (s === 2 && o.s === 1) { if (!(o.h >= 140 && o.h <= 215)) return E('Boyunu santim olarak yaz.'); if (!(o.by >= 1940 && o.by <= +now().slice(0, 4) - 18)) return E('Doğum yılını dört haneyle yaz. Kantar 18 yaş üstü için.'); if (o.wa && (o.wa < 55 || o.wa > 180 || (o.nk && o.nk >= o.wa))) return E('Bel ve boyun ölçüsünü kontrol et.'); } if (s === 3) { if (o.kc && (o.kc < 900 || o.kc > 7000)) return E('Kaloriyi kontrol et ya da boş bırak.'); if (o.wk > 90) return E('Haftalık saati kontrol et.'); if (!o.ph) { o.ph = 'cut'; o.ph = obCalc().rec; } if (o.gw == null || (o.ph === 'cut' && o.gw >= o.w) || (o.ph === 'bulk' && o.gw <= o.w)) o.gw = Math.round(o.ph === 'cut' ? o.w * .93 : o.w + 5); } o.s = s; render(); scrollTo(0, 0); },
     obGo() { const o = ob, f = obCalc(), t = now(); if (o.ph === 'cut' && !(o.gw >= 45 && o.gw < o.w) || o.ph === 'bulk' && !(o.gw > o.w && o.gw < 160)) { $('#ob-gw').focus(); return toast(o.ph === 'cut' ? 'Hedef kilon bugünkünden düşük olmalı.' : 'Hedef kilon bugünkünden yüksek olmalı.'); } save('profile', null, { h: o.h, by: o.by, wk: o.wk || 0, w0: o.w, wc: o.w, nk: o.nk, start: t, on: t, phase: o.ph, ph0: o.ph, gw: o.ph === 'hold' ? null : o.gw, tr: o.tr, e0: f.p.e0, e0sd: f.p.sd, kph: f.p.kph, kcal: f.kcal, k0: f.kcal, pk: 2, kSince: null, seed: null }); save('days', t, { w: o.w, ...(o.wa ? { wa: o.wa } : {}), ...(o.nk ? { nk: o.nk } : {}) }); ob = null; tab = 'bugun'; render(); scrollTo(0, 0); },
-    demo() { close(); const t = now(); demo = { S: K.sim({ seed: 49, today: t, days: 84, we: 450, fix: true, dE: -150, badSleep: [40, 62] }).S, t }; const a = dn(demo.S.profile.start) + 4, r = $('#dr'); r.min = a; r.max = dn(t); tab = 'bugun'; demo.t = ds(a); render(true); scrollTo(0, 0); A.play(); },
+    demo(x) { close(); const t = now(); demo = { S: K.sim(x ? { seed: 6, today: t, days: 84, gain: .0035, gk: { clat: -.2, legpress: -.3, legext: -.2, rpec: -1.6, calf: .2, crunch: .3 } } : { seed: 49, today: t, days: 84, we: 450, fix: true, dE: -150, badSleep: [40, 62] }).S, t }; const a = dn(demo.S.profile.start) + 4, r = $('#dr'); r.min = a; r.max = dn(t); tab = 'bugun'; demo.t = ds(a); render(true); scrollTo(0, 0); A.play(); },
     demoX() { clearInterval(pl); pl = 0; demo = null; close(); tab = 'bugun'; kn = null; render(); scrollTo(0, 0); },
     play() { const b = $('#dp'); if (pl) { clearInterval(pl); pl = 0; b.textContent = 'Oynat'; return; } if (dn(demo.t) >= +$('#dr').max) demo.t = ds(+$('#dr').min); b.textContent = 'Durdur'; pl = setInterval(() => { if (!demo || dn(demo.t) >= +$('#dr').max) { clearInterval(pl); pl = 0; b.textContent = 'Oynat'; return; } demo.t = ds(dn(demo.t) + 1); render(true); }, 260); }
   };
@@ -1297,7 +1487,7 @@ ${demo ? '' : verH()}`, true); if (PWA && !demo) hazirMi().then(x => { const e =
   function manual(x, ti) { const t = now(), P = K.at(S, now()).profile, id = 'm' + Date.now(); save('dec', id, { d: t, code: 'elle', ti, from: P.kcal, to: x.kcal ?? P.kcal, ph: P.phase, ...(x.p2 ? { p2: x.p2 } : {}) }); save('profile', null, { kcal: x.kcal ?? P.kcal, kSince: t, ...(x.p2 ? { phase: x.p2 } : {}) }); if (x.p2) { const Q = clone(S.profile); K.regoal(Q, P.wc || P.w0); save('profile', null, { gw: Q.gw }); } onClose = render; }
   document.addEventListener('click', e => { if (e.target === sh()) { const r = sh().getBoundingClientRect(); if (e.clientY < r.top || e.clientY > r.bottom || e.clientX < r.left || e.clientX > r.right) close(); return; } const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; const [f, ...a] = b.dataset.a.split(':'); if (A[f]) A[f](a[0], a[1], b); });
   const IN = {
-    ck(k, v) { const x = num(v); ck[k] = x == null ? null : k === 'kcal' || k === 'p' ? Math.round(x) : x; }, st(k, v) { inp[k] = v; if (k === 'w') fldR(); }, felt(_, v) { inp.felt = v; }, ob(k, v) { const x = num(v); ob[k] = x; ob.t = 1; if (k === 'gw' && x && $('#ob-ti')) $('#ob-ti').textContent = obTi(); },
+    og(k, v) { og.q = v; $('#og-e').textContent = ''; ogR(); }, ck(k, v) { const x = num(v); ck[k] = x == null ? null : k === 'kcal' || k === 'p' ? Math.round(x) : x; }, st(k, v) { inp[k] = v; if (k === 'w') fldR(); }, felt(_, v) { inp.felt = v; }, ob(k, v) { const x = num(v); ob[k] = x; ob.t = 1; if (k === 'gw' && x && $('#ob-ti')) $('#ob-ti').textContent = obTi(); },
     pr(j, v, f) { const x = num(v); if (!(x > 0)) return; pSave(p => { const r = p.days[vProg.i].ex[+j]; r[f] = f === 'inc' ? x : Math.round(x); if (f === 'rest') delete r.rx; if (r.lo && !r.hi) r.hi = exOf(S, { id: r.id }).hi; if (r.hi && !r.lo) r.lo = exOf(S, { id: r.id }).lo; }); }, pg(_, v) { if (v.trim()) pSave(p => p.days[vProg.i].n = v.trim()); }
   };
   document.addEventListener('input', e => { const q = e.target.dataset && e.target.dataset.i; if (q) { const [f, a, b] = q.split(':'); if (IN[f]) IN[f](a, e.target.value, b); } if (e.target.id === 'dr') { if (pl) A.play(); demo.t = ds(+e.target.value); render(true); } });

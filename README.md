@@ -4,6 +4,7 @@ Doğal vücut geliştirme için Türkçe karar koçu. Telefonun ana ekranına ek
 Kayıtlar yalnız kullanan kişinin telefonunda durur; bu depoda hiçbir kişisel kayıt yoktur.
 
 - **Sabah ekranı:** kiloyu kaydır, dünü tek dokunuşla yaz.
+- **Saatten yapıştır:** iPhone Kestirmeler'in kopyaladığı uyku ve dinlenme nabzını okur.
 - **Karar:** haftalık kilo eğilimi, kalori ve güçten tek bir karar çıkar; kalori yazılmadığında tartıyla karar verir.
 - **Gelişim haritası:** 5 haftadan sonra hangi kasın güçlendiğini 3B modelde gösterir. Güç, kas büyümesinin dolaylı işaretidir.
 
